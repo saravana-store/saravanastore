@@ -459,11 +459,12 @@ function ProductsPage() {
               <span>Products</span>
             </div>
 
-            <h1>Explore Our Products</h1>
+            <h1>Explore Mobiles, Electronics &amp; More</h1>
 
-          <p>
-            Find the right products for your home and everyday needs.
-          </p>
+            <p>
+              Find the latest mobiles, furniture and home appliances for everyday
+              life — all in one place.
+            </p>
         </div>
       </section>
 

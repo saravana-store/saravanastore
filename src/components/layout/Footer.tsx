@@ -199,14 +199,14 @@ function Footer() {
           </div>
         </div>
 
-        {/* THREE STORE LOCATIONS */}
+        {/* STORE LOCATIONS */}
 
         <section className="site-footer__locations">
 
           <div className="site-footer__locations-heading">
             <div>
-              <span>OUR LOCATIONS</span>
-              <h3>Visit Our Stores</h3>
+              <span>OUR LOCATION</span>
+              <h3>Find Us in Jaggampeta</h3>
               <p>
                 Explore our stores and find the right location for your needs.
               </p>
@@ -228,6 +228,15 @@ function Footer() {
                   <span className="site-footer__branch-icon">
                     <i className="bi bi-shop" aria-hidden="true" />
                   </span>
+                </div>
+
+                <div className="site-footer__map-frame">
+                  <iframe
+                    src={`https://maps.google.com/maps?q=${encodeURIComponent(location.address)}&output=embed`}
+                    title={`Map showing ${location.name}`}
+                    loading="lazy"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                  />
                 </div>
 
                 <div className="site-footer__branch-details">
