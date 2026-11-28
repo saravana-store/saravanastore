@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, "..");
-const baseUrl = "https://saravanastore.in";
+const baseUrl = "https://saravanmoblies.in";
 const today = new Date().toISOString().split("T")[0];
 
 const categories = JSON.parse(

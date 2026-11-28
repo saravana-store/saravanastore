@@ -74,6 +74,6 @@ export const storeConfig = {
 
   website: {
     name: "Saravana Store",
-    url: "https://saravanastore.in",
+    url: "https://saravanmoblies.in",
   },
 } as const;
