@@ -2,7 +2,7 @@
 
 .products-page__hero {
   position: relative;
-  min-height: 310px;
+  min-height: 420px;
   display: flex;
   align-items: center;
   overflow: hidden;
@@ -356,9 +356,9 @@
 
 @media (max-width: 700px) {
   .products-page__hero {
-    min-height: 230px;
+    min-height: 300px;
     padding: 26px 0;
-    background-position: 62% center;
+    background-position: 56% center;
   }
 
   .products-page__hero::before {
