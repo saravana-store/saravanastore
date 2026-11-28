@@ -1,0 +1,252 @@
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero-section {
+  padding: 20px 0 0;
+  background: #ffffff;
+}
+
+.hero-slide .container {
+  width: min(100% - 32px, 1440px);
+  max-width: 1440px;
+}
+
+.hero-slide {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 1;
+  min-height: 0;
+  overflow: hidden;
+  background-color: #25123f;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-slide--blue {
+  background-color: #183a65;
+}
+
+.hero-slide--gold {
+  background-color: #72521d;
+}
+
+.hero-slide--green {
+  background-color: #174b3d;
+}
+
+/* =========================================
+   LEFT SIDE BUTTONS
+========================================= */
+
+.hero-slide__action {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  padding-bottom: 75px;
+  pointer-events: none;
+}
+
+.hero-slide__buttons {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  pointer-events: auto;
+}
+
+/* Primary button */
+
+.hero-view-more {
+  min-height: 46px;
+  padding: 0 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid #ffd21f;
+  border-radius: 999px;
+  background: #ffd21f;
+  color: #171717;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(32, 12, 38, 0.2);
+  font-size: 13px;
+  font-weight: 800;
+  transition: all 0.2s ease;
+}
+
+.hero-view-more:hover {
+  background: #ffe15a;
+  border-color: #ffe15a;
+  color: #171717;
+  transform: translateY(-2px);
+}
+
+/* Secondary button */
+
+.hero-offers-button {
+  min-height: 46px;
+  padding: 0 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 999px;
+  background: rgba(37, 18, 63, 0.55);
+  color: #ffffff;
+  text-decoration: none;
+  backdrop-filter: blur(6px);
+  font-size: 13px;
+  font-weight: 800;
+  transition: all 0.2s ease;
+}
+
+.hero-offers-button:hover {
+  background: #ffffff;
+  color: #25123f;
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   SLIDER CONTROLS
+========================================= */
+
+.hero-controls {
+  position: absolute;
+  z-index: 5;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.hero-pagination,
+.hero-arrows {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  pointer-events: auto;
+}
+
+.hero-dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.65);
+  transition: width 0.2s ease, background 0.2s ease;
+  cursor: pointer;
+}
+
+.hero-dot--active {
+  width: 25px;
+  background: #ffd044;
+}
+
+.hero-arrows button {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 50%;
+  background: rgba(20, 20, 20, 0.25);
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.hero-arrows button:hover {
+  color: #0b1f3a;
+  background: #ffffff;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 992px) {
+  .hero-slide {
+    aspect-ratio: 2.4 / 1;
+  }
+
+  .hero-slide__action {
+    padding-bottom: 65px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding-top: 12px;
+  }
+
+  .hero-slide {
+    aspect-ratio: 1.65 / 1;
+    background-position: center;
+  }
+
+  .hero-slide__action {
+    padding-bottom: 55px;
+  }
+
+  .hero-slide__buttons {
+    gap: 8px;
+  }
+
+  .hero-view-more,
+  .hero-offers-button {
+    min-height: 40px;
+    padding: 0 14px;
+    font-size: 11px;
+  }
+
+  .hero-controls {
+    min-height: 46px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .hero-slide {
+    aspect-ratio: 1 / 1;
+    background-position: center;
+  }
+
+  .hero-slide__action {
+    padding-bottom: 52px;
+  }
+
+  .hero-slide__buttons {
+    gap: 7px;
+  }
+
+  .hero-view-more,
+  .hero-offers-button {
+    min-height: 36px;
+    padding: 0 11px;
+    gap: 6px;
+    font-size: 10px;
+  }
+
+  .hero-arrows button {
+    width: 30px;
+    height: 30px;
+  }
+}

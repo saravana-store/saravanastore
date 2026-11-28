@@ -1,0 +1,7009 @@
+[
+  {
+    "id": "mob-001",
+    "slug": "apple-iphone-18-pro-max",
+    "name": "iPhone 18 Pro Max",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Apple",
+    "description": "Explore the Apple iPhone 18 Pro Max at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/apple/iphone-18-pro-max.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Apple"
+      },
+      {
+        "label": "Model",
+        "value": "iPhone 18 Pro Max"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-09-09"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": true,
+    "isNew": true,
+    "createdAt": "2026-09-09",
+    "attributes": {
+      "brand": "Apple",
+      "releaseDate": "2026-09-09"
+    }
+  },
+  {
+    "id": "mob-002",
+    "slug": "samsung-galaxy-f70-5g",
+    "name": "Samsung Galaxy F70 5G",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Samsung",
+    "description": "Explore the Samsung Galaxy F70 5G at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/samsung/samsung-galaxy-f70-5g.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Samsung"
+      },
+      {
+        "label": "Model",
+        "value": "Samsung Galaxy F70 5G"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-10-18"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": true,
+    "isNew": true,
+    "createdAt": "2026-10-18",
+    "attributes": {
+      "brand": "Samsung",
+      "releaseDate": "2026-10-18"
+    }
+  },
+  {
+    "id": "mob-003",
+    "slug": "google-pixel-11-pro-xl",
+    "name": "Google Pixel 11 Pro XL",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Google",
+    "description": "Explore the Google Pixel 11 Pro XL at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/google/google-pixel-11-pro-xl.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Google"
+      },
+      {
+        "label": "Model",
+        "value": "Google Pixel 11 Pro XL"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-08-12"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": true,
+    "isNew": true,
+    "createdAt": "2026-08-12",
+    "attributes": {
+      "brand": "Google",
+      "releaseDate": "2026-08-12"
+    }
+  },
+  {
+    "id": "mob-004",
+    "slug": "vivo-x500-pro-max",
+    "name": "Vivo X500 Pro Max",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "vivo",
+    "description": "Explore the Vivo X500 Pro Max at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/vivo/vivo-x500-pro-max.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "vivo"
+      },
+      {
+        "label": "Model",
+        "value": "Vivo X500 Pro Max"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-11-26"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": true,
+    "isNew": true,
+    "createdAt": "2026-11-26",
+    "attributes": {
+      "brand": "vivo",
+      "releaseDate": "2026-11-26"
+    }
+  },
+  {
+    "id": "mob-005",
+    "slug": "oneplus-n6x",
+    "name": "OnePlus N6x",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "OnePlus",
+    "description": "Explore the OnePlus N6x at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/oneplus/oneplus-n6x.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "OnePlus"
+      },
+      {
+        "label": "Model",
+        "value": "OnePlus N6x"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-07-31"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": true,
+    "isNew": true,
+    "createdAt": "2026-07-31",
+    "attributes": {
+      "brand": "OnePlus",
+      "releaseDate": "2026-07-31"
+    }
+  },
+  {
+    "id": "mob-006",
+    "slug": "nothing-phone-4a-pro",
+    "name": "Nothing Phone 4a Pro",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Nothing",
+    "description": "Explore the Nothing Phone 4a Pro at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/nothing/nothing-phone-4a-pro.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Nothing"
+      },
+      {
+        "label": "Model",
+        "value": "Nothing Phone 4a Pro"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-03-05"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": true,
+    "isNew": true,
+    "createdAt": "2026-03-05",
+    "attributes": {
+      "brand": "Nothing",
+      "releaseDate": "2026-03-05"
+    }
+  },
+  {
+    "id": "mob-007",
+    "slug": "motorola-edge-70-neo",
+    "name": "Motorola Edge 70 Neo",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Motorola",
+    "description": "Explore the Motorola Edge 70 Neo at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/motorola/motorola-edge-70-neo.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Motorola"
+      },
+      {
+        "label": "Model",
+        "value": "Motorola Edge 70 Neo"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-11-24"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": true,
+    "isNew": true,
+    "createdAt": "2026-11-24",
+    "attributes": {
+      "brand": "Motorola",
+      "releaseDate": "2026-11-24"
+    }
+  },
+  {
+    "id": "mob-008",
+    "slug": "oppo-find-x10-pro-max",
+    "name": "OPPO Find X10 Pro Max",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "OPPO",
+    "description": "Explore the OPPO Find X10 Pro Max at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/oppo/oppo-find-x10-pro-max.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "OPPO"
+      },
+      {
+        "label": "Model",
+        "value": "OPPO Find X10 Pro Max"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-10-22"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": true,
+    "isNew": true,
+    "createdAt": "2026-10-22",
+    "attributes": {
+      "brand": "OPPO",
+      "releaseDate": "2026-10-22"
+    }
+  },
+  {
+    "id": "mob-009",
+    "slug": "ai-plus-nova-2-power-5g",
+    "name": "Ai+ Nova 2 Power 5G",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Ai+",
+    "description": "Explore the Ai+ Nova 2 Power 5G at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/ai-plus/ai-plus-nova-2-power-5g.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Ai+"
+      },
+      {
+        "label": "Model",
+        "value": "Ai+ Nova 2 Power 5G"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-09-19"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-09-19",
+    "attributes": {
+      "brand": "Ai+",
+      "releaseDate": "2026-09-19"
+    }
+  },
+  {
+    "id": "mob-010",
+    "slug": "ai-plus-pulse-2-fe",
+    "name": "Ai+ Pulse 2 FE",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Ai+",
+    "description": "Explore the Ai+ Pulse 2 FE at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/ai-plus/ai-plus-pulse-2-fe.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Ai+"
+      },
+      {
+        "label": "Model",
+        "value": "Ai+ Pulse 2 FE"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-09-28"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-09-28",
+    "attributes": {
+      "brand": "Ai+",
+      "releaseDate": "2026-09-28"
+    }
+  },
+  {
+    "id": "mob-011",
+    "slug": "apple-iphone-18-pro",
+    "name": "iPhone 18 Pro",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Apple",
+    "description": "Explore the Apple iPhone 18 Pro at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/apple/iphone-18-pro.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Apple"
+      },
+      {
+        "label": "Model",
+        "value": "iPhone 18 Pro"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-09-09"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-09-09",
+    "attributes": {
+      "brand": "Apple",
+      "releaseDate": "2026-09-09"
+    }
+  },
+  {
+    "id": "mob-012",
+    "slug": "apple-iphone-duo",
+    "name": "iPhone Duo",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Apple",
+    "description": "Explore the Apple iPhone Duo at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/apple/iphone-duo.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Apple"
+      },
+      {
+        "label": "Model",
+        "value": "iPhone Duo"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-09-09"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-09-09",
+    "attributes": {
+      "brand": "Apple",
+      "releaseDate": "2026-09-09"
+    }
+  },
+  {
+    "id": "mob-013",
+    "slug": "cmf-by-nothing-phone-2-pro",
+    "name": "CMF by Nothing Phone 2 Pro",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "CMF",
+    "description": "Explore the CMF by Nothing Phone 2 Pro at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/cmf/cmf-by-nothing-phone-2-pro.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "CMF"
+      },
+      {
+        "label": "Model",
+        "value": "CMF by Nothing Phone 2 Pro"
+      },
+      {
+        "label": "Release Date",
+        "value": "2025-04-28"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": false,
+    "createdAt": "2025-04-28",
+    "attributes": {
+      "brand": "CMF",
+      "releaseDate": "2025-04-28"
+    }
+  },
+  {
+    "id": "mob-014",
+    "slug": "fire-boltt-boltt-ace-5g",
+    "name": "Boltt Ace 5G",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Fire-Boltt",
+    "description": "Explore the Fire-Boltt Boltt Ace 5G at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/fire-boltt/boltt-ace-5g.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Fire-Boltt"
+      },
+      {
+        "label": "Model",
+        "value": "Boltt Ace 5G"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-08-25"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-08-25",
+    "attributes": {
+      "brand": "Fire-Boltt",
+      "releaseDate": "2026-08-25"
+    }
+  },
+  {
+    "id": "mob-015",
+    "slug": "fire-boltt-boltt-evo",
+    "name": "Boltt Evo",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Fire-Boltt",
+    "description": "Explore the Fire-Boltt Boltt Evo at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/fire-boltt/boltt-evo.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Fire-Boltt"
+      },
+      {
+        "label": "Model",
+        "value": "Boltt Evo"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-08-25"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-08-25",
+    "attributes": {
+      "brand": "Fire-Boltt",
+      "releaseDate": "2026-08-25"
+    }
+  },
+  {
+    "id": "mob-016",
+    "slug": "google-pixel-11-pro",
+    "name": "Google Pixel 11 Pro",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Google",
+    "description": "Explore the Google Pixel 11 Pro at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/google/google-pixel-11-pro.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Google"
+      },
+      {
+        "label": "Model",
+        "value": "Google Pixel 11 Pro"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-08-12"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-08-12",
+    "attributes": {
+      "brand": "Google",
+      "releaseDate": "2026-08-12"
+    }
+  },
+  {
+    "id": "mob-017",
+    "slug": "hmd-rise",
+    "name": "HMD Rise",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "HMD",
+    "description": "Explore the HMD Rise at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/hmd/hmd-rise.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "HMD"
+      },
+      {
+        "label": "Model",
+        "value": "HMD Rise"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-11-26"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-11-26",
+    "attributes": {
+      "brand": "HMD",
+      "releaseDate": "2026-11-26"
+    }
+  },
+  {
+    "id": "mob-018",
+    "slug": "hmd-vibe-2-pro-5g",
+    "name": "HMD Vibe 2 Pro 5G",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "HMD",
+    "description": "Explore the HMD Vibe 2 Pro 5G at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/hmd/hmd-vibe-2-pro-5g.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "HMD"
+      },
+      {
+        "label": "Model",
+        "value": "HMD Vibe 2 Pro 5G"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-09-29"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-09-29",
+    "attributes": {
+      "brand": "HMD",
+      "releaseDate": "2026-09-29"
+    }
+  },
+  {
+    "id": "mob-019",
+    "slug": "honor-x9c",
+    "name": "Honor X9c",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "HONOR",
+    "description": "Explore the Honor X9c at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/honor/honor-x9c.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "HONOR"
+      },
+      {
+        "label": "Model",
+        "value": "Honor X9c"
+      },
+      {
+        "label": "Release Date",
+        "value": "2024-11-05"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": false,
+    "createdAt": "2024-11-05",
+    "attributes": {
+      "brand": "HONOR",
+      "releaseDate": "2024-11-05"
+    }
+  },
+  {
+    "id": "mob-020",
+    "slug": "infinix-hot-70-pro-5g-plus",
+    "name": "Infinix Hot 70 Pro 5G+",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Infinix",
+    "description": "Explore the Infinix Hot 70 Pro 5G+ at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/infinix/infinix-hot-70-pro-5g-plus.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Infinix"
+      },
+      {
+        "label": "Model",
+        "value": "Infinix Hot 70 Pro 5G+"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-09-04"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-09-04",
+    "attributes": {
+      "brand": "Infinix",
+      "releaseDate": "2026-09-04"
+    }
+  },
+  {
+    "id": "mob-021",
+    "slug": "infinix-note-60-pro-pininfarina-edition",
+    "name": "Infinix Note 60 Pro Pininfarina Edition",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Infinix",
+    "description": "Explore the Infinix Note 60 Pro Pininfarina Edition at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/infinix/infinix-note-60-pro-pininfarina-edition.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Infinix"
+      },
+      {
+        "label": "Model",
+        "value": "Infinix Note 60 Pro Pininfarina Edition"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-06-24"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-06-24",
+    "attributes": {
+      "brand": "Infinix",
+      "releaseDate": "2026-06-24"
+    }
+  },
+  {
+    "id": "mob-022",
+    "slug": "iqoo-z11",
+    "name": "iQOO Z11",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "iQOO",
+    "description": "Explore the iQOO Z11 at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/iqoo/iqoo-z11.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "iQOO"
+      },
+      {
+        "label": "Model",
+        "value": "iQOO Z11"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-08-20"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-08-20",
+    "attributes": {
+      "brand": "iQOO",
+      "releaseDate": "2026-08-20"
+    }
+  },
+  {
+    "id": "mob-023",
+    "slug": "iqoo-z11xa",
+    "name": "iQOO Z11xa",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "iQOO",
+    "description": "Explore the iQOO Z11xa at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/iqoo/iqoo-z11xa.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "iQOO"
+      },
+      {
+        "label": "Model",
+        "value": "iQOO Z11xa"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-08-07"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-08-07",
+    "attributes": {
+      "brand": "iQOO",
+      "releaseDate": "2026-08-07"
+    }
+  },
+  {
+    "id": "mob-024",
+    "slug": "itel-zeno-100-pro",
+    "name": "Itel Zeno 100 Pro",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "itel",
+    "description": "Explore the Itel Zeno 100 Pro at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/itel/itel-zeno-100-pro.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "itel"
+      },
+      {
+        "label": "Model",
+        "value": "Itel Zeno 100 Pro"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-07-16"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-07-16",
+    "attributes": {
+      "brand": "itel",
+      "releaseDate": "2026-07-16"
+    }
+  },
+  {
+    "id": "mob-025",
+    "slug": "itel-zeno-300",
+    "name": "Itel Zeno 300",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "itel",
+    "description": "Explore the Itel Zeno 300 at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/itel/itel-zeno-300.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "itel"
+      },
+      {
+        "label": "Model",
+        "value": "Itel Zeno 300"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-09-28"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-09-28",
+    "attributes": {
+      "brand": "itel",
+      "releaseDate": "2026-09-28"
+    }
+  },
+  {
+    "id": "mob-026",
+    "slug": "karbonn-rebel",
+    "name": "Karbonn Rebel",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Karbonn",
+    "description": "Explore the Karbonn Rebel at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/karbonn/karbonn-rebel.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Karbonn"
+      },
+      {
+        "label": "Model",
+        "value": "Karbonn Rebel"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-11-02"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-11-02",
+    "attributes": {
+      "brand": "Karbonn",
+      "releaseDate": "2026-11-02"
+    }
+  },
+  {
+    "id": "mob-027",
+    "slug": "karbonn-rebel-pro",
+    "name": "Karbonn Rebel Pro",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Karbonn",
+    "description": "Explore the Karbonn Rebel Pro at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/karbonn/karbonn-rebel-pro.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Karbonn"
+      },
+      {
+        "label": "Model",
+        "value": "Karbonn Rebel Pro"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-11-02"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-11-02",
+    "attributes": {
+      "brand": "Karbonn",
+      "releaseDate": "2026-11-02"
+    }
+  },
+  {
+    "id": "mob-028",
+    "slug": "lava-aura-curve",
+    "name": "Lava Aura Curve",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Lava",
+    "description": "Explore the Lava Aura Curve at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/lava/lava-aura-curve.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Lava"
+      },
+      {
+        "label": "Model",
+        "value": "Lava Aura Curve"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-10-21"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-10-21",
+    "attributes": {
+      "brand": "Lava",
+      "releaseDate": "2026-10-21"
+    }
+  },
+  {
+    "id": "mob-029",
+    "slug": "lava-smart-4-pro",
+    "name": "Lava Smart 4 Pro",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Lava",
+    "description": "Explore the Lava Smart 4 Pro at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/lava/lava-smart-4-pro.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Lava"
+      },
+      {
+        "label": "Model",
+        "value": "Lava Smart 4 Pro"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-11-20"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-11-20",
+    "attributes": {
+      "brand": "Lava",
+      "releaseDate": "2026-11-20"
+    }
+  },
+  {
+    "id": "mob-030",
+    "slug": "mivi-one-5g",
+    "name": "Mivi One 5G",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Mivi",
+    "description": "Explore the Mivi One 5G at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/mivi/mivi-one-5g.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Mivi"
+      },
+      {
+        "label": "Model",
+        "value": "Mivi One 5G"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-09-24"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-09-24",
+    "attributes": {
+      "brand": "Mivi",
+      "releaseDate": "2026-09-24"
+    }
+  },
+  {
+    "id": "mob-031",
+    "slug": "motorola-moto-g-max",
+    "name": "Moto G Max",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Motorola",
+    "description": "Explore the Motorola Moto G Max at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/motorola/moto-g-max.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Motorola"
+      },
+      {
+        "label": "Model",
+        "value": "Moto G Max"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-08-14"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-08-14",
+    "attributes": {
+      "brand": "Motorola",
+      "releaseDate": "2026-08-14"
+    }
+  },
+  {
+    "id": "mob-032",
+    "slug": "motorola-moto-g77-power",
+    "name": "Moto G77 Power",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Motorola",
+    "description": "Explore the Motorola Moto G77 Power at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/motorola/moto-g77-power.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Motorola"
+      },
+      {
+        "label": "Model",
+        "value": "Moto G77 Power"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-07-08"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-07-08",
+    "attributes": {
+      "brand": "Motorola",
+      "releaseDate": "2026-07-08"
+    }
+  },
+  {
+    "id": "mob-033",
+    "slug": "nothing-phone-4b",
+    "name": "Nothing Phone (4b)",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Nothing",
+    "description": "Explore the Nothing Phone (4b) at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/nothing/nothing-phone-4b.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Nothing"
+      },
+      {
+        "label": "Model",
+        "value": "Nothing Phone (4b)"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-07-07"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-07-07",
+    "attributes": {
+      "brand": "Nothing",
+      "releaseDate": "2026-07-07"
+    }
+  },
+  {
+    "id": "mob-034",
+    "slug": "oneplus-n6-lite-4g",
+    "name": "OnePlus N6 Lite 4G",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "OnePlus",
+    "description": "Explore the OnePlus N6 Lite 4G at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/oneplus/oneplus-n6-lite-4g.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "OnePlus"
+      },
+      {
+        "label": "Model",
+        "value": "OnePlus N6 Lite 4G"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-09-22"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-09-22",
+    "attributes": {
+      "brand": "OnePlus",
+      "releaseDate": "2026-09-22"
+    }
+  },
+  {
+    "id": "mob-035",
+    "slug": "oppo-f35-5g",
+    "name": "OPPO F35 5G",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "OPPO",
+    "description": "Explore the OPPO F35 5G at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/oppo/oppo-f35-5g.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "OPPO"
+      },
+      {
+        "label": "Model",
+        "value": "OPPO F35 5G"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-10-05"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-10-05",
+    "attributes": {
+      "brand": "OPPO",
+      "releaseDate": "2026-10-05"
+    }
+  },
+  {
+    "id": "mob-036",
+    "slug": "oppo-find-x10",
+    "name": "OPPO Find X10",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "OPPO",
+    "description": "Explore the OPPO Find X10 at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/oppo/oppo-find-x10.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "OPPO"
+      },
+      {
+        "label": "Model",
+        "value": "OPPO Find X10"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-10-22"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-10-22",
+    "attributes": {
+      "brand": "OPPO",
+      "releaseDate": "2026-10-22"
+    }
+  },
+  {
+    "id": "mob-037",
+    "slug": "philips-s7221-5g",
+    "name": "Philips S7221 5G",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Philips",
+    "description": "Explore the Philips S7221 5G at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/philips/philips-s7221-5g.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Philips"
+      },
+      {
+        "label": "Model",
+        "value": "Philips S7221 5G"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-09-02"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-09-02",
+    "attributes": {
+      "brand": "Philips",
+      "releaseDate": "2026-09-02"
+    }
+  },
+  {
+    "id": "mob-038",
+    "slug": "poco-x8",
+    "name": "Poco X8",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "POCO",
+    "description": "Explore the Poco X8 at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/poco/poco-x8.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "POCO"
+      },
+      {
+        "label": "Model",
+        "value": "Poco X8"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-09-04"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-09-04",
+    "attributes": {
+      "brand": "POCO",
+      "releaseDate": "2026-09-04"
+    }
+  },
+  {
+    "id": "mob-039",
+    "slug": "poco-x8-power",
+    "name": "Poco X8 Power",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "POCO",
+    "description": "Explore the Poco X8 Power at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/poco/poco-x8-power.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "POCO"
+      },
+      {
+        "label": "Model",
+        "value": "Poco X8 Power"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-09-04"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-09-04",
+    "attributes": {
+      "brand": "POCO",
+      "releaseDate": "2026-09-04"
+    }
+  },
+  {
+    "id": "mob-040",
+    "slug": "realme-16-pro-harry-potter-edition",
+    "name": "Realme 16 Pro Harry Potter Edition",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "realme",
+    "description": "Explore the Realme 16 Pro Harry Potter Edition at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/realme/realme-16-pro-harry-potter-edition.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "realme"
+      },
+      {
+        "label": "Model",
+        "value": "Realme 16 Pro Harry Potter Edition"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-09-21"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-09-21",
+    "attributes": {
+      "brand": "realme",
+      "releaseDate": "2026-09-21"
+    }
+  },
+  {
+    "id": "mob-041",
+    "slug": "realme-p4s-lite",
+    "name": "Realme P4s Lite",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "realme",
+    "description": "Explore the Realme P4s Lite at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/realme/realme-p4s-lite.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "realme"
+      },
+      {
+        "label": "Model",
+        "value": "Realme P4s Lite"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-10-01"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-10-01",
+    "attributes": {
+      "brand": "realme",
+      "releaseDate": "2026-10-01"
+    }
+  },
+  {
+    "id": "mob-042",
+    "slug": "redmi-17c-5g",
+    "name": "Redmi 17C 5G",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Redmi",
+    "description": "Explore the Redmi 17C 5G at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/redmi/redmi-17c-5g.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Redmi"
+      },
+      {
+        "label": "Model",
+        "value": "Redmi 17C 5G"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-10-01"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-10-01",
+    "attributes": {
+      "brand": "Redmi",
+      "releaseDate": "2026-10-01"
+    }
+  },
+  {
+    "id": "mob-043",
+    "slug": "redmi-note-17-pro",
+    "name": "Redmi Note 17 Pro",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Redmi",
+    "description": "Explore the Redmi Note 17 Pro at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/redmi/redmi-note-17-pro.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Redmi"
+      },
+      {
+        "label": "Model",
+        "value": "Redmi Note 17 Pro"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-09-15"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-09-15",
+    "attributes": {
+      "brand": "Redmi",
+      "releaseDate": "2026-09-15"
+    }
+  },
+  {
+    "id": "mob-044",
+    "slug": "redmi-note-17-pro-max-5g",
+    "name": "Redmi Note 17 Pro Max 5G",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Redmi",
+    "description": "Explore the Redmi Note 17 Pro Max 5G at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/redmi/redmi-note-17-pro-max-5g.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Redmi"
+      },
+      {
+        "label": "Model",
+        "value": "Redmi Note 17 Pro Max 5G"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-09-15"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-09-15",
+    "attributes": {
+      "brand": "Redmi",
+      "releaseDate": "2026-09-15"
+    }
+  },
+  {
+    "id": "mob-045",
+    "slug": "samsung-galaxy-a08",
+    "name": "Samsung Galaxy A08",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Samsung",
+    "description": "Explore the Samsung Galaxy A08 at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/samsung/samsung-galaxy-a08.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Samsung"
+      },
+      {
+        "label": "Model",
+        "value": "Samsung Galaxy A08"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-09-16"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-09-16",
+    "attributes": {
+      "brand": "Samsung",
+      "releaseDate": "2026-09-16"
+    }
+  },
+  {
+    "id": "mob-046",
+    "slug": "tecno-spark-50s-5g",
+    "name": "Tecno Spark 50S 5G",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "TECNO",
+    "description": "Explore the Tecno Spark 50S 5G at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/tecno/tecno-spark-50s-5g.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "TECNO"
+      },
+      {
+        "label": "Model",
+        "value": "Tecno Spark 50S 5G"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-10-16"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-10-16",
+    "attributes": {
+      "brand": "TECNO",
+      "releaseDate": "2026-10-16"
+    }
+  },
+  {
+    "id": "mob-047",
+    "slug": "tecno-spark-go-3-pro",
+    "name": "Tecno Spark Go 3 Pro",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "TECNO",
+    "description": "Explore the Tecno Spark Go 3 Pro at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/tecno/tecno-spark-go-3-pro.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "TECNO"
+      },
+      {
+        "label": "Model",
+        "value": "Tecno Spark Go 3 Pro"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-08-28"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-08-28",
+    "attributes": {
+      "brand": "TECNO",
+      "releaseDate": "2026-08-28"
+    }
+  },
+  {
+    "id": "mob-048",
+    "slug": "vivo-x500",
+    "name": "Vivo X500",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "vivo",
+    "description": "Explore the Vivo X500 at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/vivo/vivo-x500.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "vivo"
+      },
+      {
+        "label": "Model",
+        "value": "Vivo X500"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-11-26"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-11-26",
+    "attributes": {
+      "brand": "vivo",
+      "releaseDate": "2026-11-26"
+    }
+  },
+  {
+    "id": "mob-049",
+    "slug": "vivo-x500-pro",
+    "name": "Vivo X500 Pro",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "vivo",
+    "description": "Explore the Vivo X500 Pro at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/vivo/vivo-x500-pro.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "vivo"
+      },
+      {
+        "label": "Model",
+        "value": "Vivo X500 Pro"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-11-26"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-11-26",
+    "attributes": {
+      "brand": "vivo",
+      "releaseDate": "2026-11-26"
+    }
+  },
+  {
+    "id": "mob-050",
+    "slug": "xiaomi-17t",
+    "name": "Xiaomi 17T",
+    "categoryId": "mobiles",
+    "categoryPath": [
+      "mobiles"
+    ],
+    "brand": "Xiaomi",
+    "description": "Explore the Xiaomi 17T at Saravan Mobiles. Available in store — contact us on WhatsApp for colour options, storage variants, and today's best store offer.",
+    "images": [
+      "/assets/categories/mobiles/xiaomi/xiaomi-17t.jpg"
+    ],
+    "specifications": [
+      {
+        "label": "Brand",
+        "value": "Xiaomi"
+      },
+      {
+        "label": "Model",
+        "value": "Xiaomi 17T"
+      },
+      {
+        "label": "Release Date",
+        "value": "2026-05-28"
+      },
+      {
+        "label": "Availability",
+        "value": "Available at Saravan Mobiles"
+      },
+      {
+        "label": "Warranty",
+        "value": "Official Brand Warranty"
+      }
+    ],
+    "availability": "in-stock",
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-05-28",
+    "attributes": {
+      "brand": "Xiaomi",
+      "releaseDate": "2026-05-28"
+    }
+  },
+  {
+    "id": "ss-001",
+    "slug": "cot-diwan-cots-6-x-3-ft-001",
+    "name": "Cot - Diwan Cots- 6 x 3 ft",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Cot",
+        "value": "6 x 3 ft"
+      }
+    ],
+    "availability": "on-request",
+    "featured": true,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Diwan Cots",
+      "specValue": "6 x 3",
+      "unit": "ft"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-002",
+    "slug": "cot-diwan-cots-6-x-2-5-ft-002",
+    "name": "Cot - Diwan Cots- 6 x 2.5 ft",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Cot",
+        "value": "6 x 2.5 ft"
+      }
+    ],
+    "availability": "on-request",
+    "featured": true,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Diwan Cots",
+      "specValue": "6 x 2.5",
+      "unit": "ft"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-003",
+    "slug": "cot-teak-cots-6-x-6-ft-003",
+    "name": "Cot - Teak Cots- 6 x 6 ft",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Cot",
+        "value": "6 x 6 ft"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Teak Cots",
+      "specValue": "6 x 6",
+      "unit": "ft"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-004",
+    "slug": "cot-teak-cots-5-x-6-ft-004",
+    "name": "Cot - Teak Cots- 5 x 6 ft",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Cot",
+        "value": "5 x 6 ft"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Teak Cots",
+      "specValue": "5 x 6",
+      "unit": "ft"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-005",
+    "slug": "cot-teak-cots-4-x-6-ft-005",
+    "name": "Cot - Teak Cots- 4 x 6 ft",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Cot",
+        "value": "4 x 6 ft"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Teak Cots",
+      "specValue": "4 x 6",
+      "unit": "ft"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-006",
+    "slug": "cot-fancy-cots-6-x-6-ft-006",
+    "name": "Cot - Fancy Cots- 6 x 6 ft",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Cot",
+        "value": "6 x 6 ft"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Fancy Cots",
+      "specValue": "6 x 6",
+      "unit": "ft"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-007",
+    "slug": "cot-fancy-cots-5-x-6-ft-007",
+    "name": "Cot - Fancy Cots- 5 x 6 ft",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Cot",
+        "value": "5 x 6 ft"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Fancy Cots",
+      "specValue": "5 x 6",
+      "unit": "ft"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-008",
+    "slug": "cot-fancy-cots-4-x-6-ft-008",
+    "name": "Cot - Fancy Cots- 4 x 6 ft",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Cot",
+        "value": "4 x 6 ft"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Fancy Cots",
+      "specValue": "4 x 6",
+      "unit": "ft"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-009",
+    "slug": "bed-6-x-6-ft-009",
+    "name": "Bed 6 x 6 ft",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Bed",
+        "value": "6 x 6 ft"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "6 x 6",
+      "unit": "ft"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-010",
+    "slug": "bed-6-x-5-ft-010",
+    "name": "Bed 6 x 5 ft",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Bed",
+        "value": "6 x 5 ft"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "6 x 5",
+      "unit": "ft"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-011",
+    "slug": "bed-6-x-3-ft-011",
+    "name": "Bed 6 x 3 ft",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Bed",
+        "value": "6 x 3 ft"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "6 x 3",
+      "unit": "ft"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-012",
+    "slug": "bed-6-x-2-5-ft-012",
+    "name": "Bed 6 x 2.5 ft",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Bed",
+        "value": "6 x 2.5 ft"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "6 x 2.5",
+      "unit": "ft"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-013",
+    "slug": "dining-table-teak-dining-table-with-glass-top-013",
+    "name": "Dining Table - Teak Dining Table with Glass Top",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Teak Dining Table with Glass Top"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-014",
+    "slug": "dining-table-normal-dining-table-014",
+    "name": "Dining Table - Normal Dining Table",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Normal Dining Table"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-015",
+    "slug": "dressing-table-6-x-3-ft-015",
+    "name": "Dressing Table 6 x 3 ft",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Dressing Table",
+        "value": "6 x 3 ft"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "6 x 3",
+      "unit": "ft"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-016",
+    "slug": "dressing-table-6-x-2-5-ft-016",
+    "name": "Dressing Table 6 x 2.5 ft",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Dressing Table",
+        "value": "6 x 2.5 ft"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "6 x 2.5",
+      "unit": "ft"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-017",
+    "slug": "sofa-individual-sofa-017",
+    "name": "Sofa - Individual Sofa",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Individual Sofa"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-018",
+    "slug": "sofa-sofa-set-3-1-1-seater-018",
+    "name": "Sofa - Sofa Set- 3+1+1 Seater",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Sofa",
+        "value": "3+1+1 Seater"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Sofa Set",
+      "specValue": "3+1+1",
+      "unit": "Seater"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-019",
+    "slug": "storage-furniture-beeroova-wooden-cupboard-019",
+    "name": "Storage Furniture - Beeroova / Wooden Cupboard",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Beeroova / Wooden Cupboard"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-020",
+    "slug": "office-furniture-office-table-020",
+    "name": "Office Furniture - Office Table",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Office Table"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-021",
+    "slug": "office-furniture-office-chair-021",
+    "name": "Office Furniture - Office Chair",
+    "categoryId": "furniture",
+    "categoryPath": [
+      "furniture"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Office Chair"
+    },
+    "price": 14999,
+    "originalPrice": 18999
+  },
+  {
+    "id": "ss-022",
+    "slug": "midea-semi-automatic-7-kg-022",
+    "name": "Midea Semi-Automatic 7 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Semi-Automatic",
+        "value": "7 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": true,
+    "isNew": false,
+    "brand": "Midea",
+    "attributes": {
+      "catalogueBrandOrType": "Midea",
+      "specValue": "7",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-023",
+    "slug": "midea-semi-automatic-7-5-kg-023",
+    "name": "Midea Semi-Automatic 7.5 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Semi-Automatic",
+        "value": "7.5 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": true,
+    "isNew": false,
+    "brand": "Midea",
+    "attributes": {
+      "catalogueBrandOrType": "Midea",
+      "specValue": "7.5",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-024",
+    "slug": "midea-semi-automatic-8-kg-024",
+    "name": "Midea Semi-Automatic 8 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Semi-Automatic",
+        "value": "8 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Midea",
+    "attributes": {
+      "catalogueBrandOrType": "Midea",
+      "specValue": "8",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-025",
+    "slug": "midea-semi-automatic-9-kg-025",
+    "name": "Midea Semi-Automatic 9 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Semi-Automatic",
+        "value": "9 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Midea",
+    "attributes": {
+      "catalogueBrandOrType": "Midea",
+      "specValue": "9",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-026",
+    "slug": "midea-semi-automatic-10-kg-026",
+    "name": "Midea Semi-Automatic 10 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Semi-Automatic",
+        "value": "10 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Midea",
+    "attributes": {
+      "catalogueBrandOrType": "Midea",
+      "specValue": "10",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-027",
+    "slug": "midea-semi-automatic-12-kg-027",
+    "name": "Midea Semi-Automatic 12 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Semi-Automatic",
+        "value": "12 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Midea",
+    "attributes": {
+      "catalogueBrandOrType": "Midea",
+      "specValue": "12",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-028",
+    "slug": "midea-semi-automatic-14-kg-028",
+    "name": "Midea Semi-Automatic 14 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Semi-Automatic",
+        "value": "14 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Midea",
+    "attributes": {
+      "catalogueBrandOrType": "Midea",
+      "specValue": "14",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-029",
+    "slug": "lloyd-semi-automatic-7-kg-029",
+    "name": "Lloyd Semi-Automatic 7 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Semi-Automatic",
+        "value": "7 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Lloyd",
+    "attributes": {
+      "catalogueBrandOrType": "Lloyd",
+      "specValue": "7",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-030",
+    "slug": "whirlpool-semi-automatic-7-2-kg-030",
+    "name": "Whirlpool Semi-Automatic 7.2 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Semi-Automatic",
+        "value": "7.2 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Whirlpool",
+    "attributes": {
+      "catalogueBrandOrType": "Whirlpool",
+      "specValue": "7.2",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-031",
+    "slug": "akai-semi-automatic-7-kg-031",
+    "name": "Akai Semi-Automatic 7 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Semi-Automatic",
+        "value": "7 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Akai",
+    "attributes": {
+      "catalogueBrandOrType": "Akai",
+      "specValue": "7",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-032",
+    "slug": "lloyd-top-load-7-kg-032",
+    "name": "Lloyd Top-Load 7 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Top-Load",
+        "value": "7 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Lloyd",
+    "attributes": {
+      "catalogueBrandOrType": "Lloyd",
+      "specValue": "7",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-033",
+    "slug": "lloyd-top-load-8-kg-033",
+    "name": "Lloyd Top-Load 8 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Top-Load",
+        "value": "8 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Lloyd",
+    "attributes": {
+      "catalogueBrandOrType": "Lloyd",
+      "specValue": "8",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-034",
+    "slug": "ifb-top-load-7-kg-034",
+    "name": "IFB Top-Load 7 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Top-Load",
+        "value": "7 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "IFB",
+    "attributes": {
+      "catalogueBrandOrType": "IFB",
+      "specValue": "7",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-035",
+    "slug": "ifb-top-load-8-kg-035",
+    "name": "IFB Top-Load 8 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Top-Load",
+        "value": "8 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "IFB",
+    "attributes": {
+      "catalogueBrandOrType": "IFB",
+      "specValue": "8",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-036",
+    "slug": "ifb-top-load-9-kg-036",
+    "name": "IFB Top-Load 9 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Top-Load",
+        "value": "9 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "IFB",
+    "attributes": {
+      "catalogueBrandOrType": "IFB",
+      "specValue": "9",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-037",
+    "slug": "whirlpool-top-load-7-2-kg-037",
+    "name": "Whirlpool Top-Load 7.2 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Top-Load",
+        "value": "7.2 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Whirlpool",
+    "attributes": {
+      "catalogueBrandOrType": "Whirlpool",
+      "specValue": "7.2",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-038",
+    "slug": "whirlpool-top-load-8-5-kg-038",
+    "name": "Whirlpool Top-Load 8.5 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Top-Load",
+        "value": "8.5 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Whirlpool",
+    "attributes": {
+      "catalogueBrandOrType": "Whirlpool",
+      "specValue": "8.5",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-039",
+    "slug": "whirlpool-top-load-9-kg-039",
+    "name": "Whirlpool Top-Load 9 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Top-Load",
+        "value": "9 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Whirlpool",
+    "attributes": {
+      "catalogueBrandOrType": "Whirlpool",
+      "specValue": "9",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-040",
+    "slug": "toshiba-top-load-7-kg-040",
+    "name": "Toshiba Top-Load 7 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Top-Load",
+        "value": "7 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Toshiba",
+    "attributes": {
+      "catalogueBrandOrType": "Toshiba",
+      "specValue": "7",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-041",
+    "slug": "toshiba-top-load-8-kg-041",
+    "name": "Toshiba Top-Load 8 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Top-Load",
+        "value": "8 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Toshiba",
+    "attributes": {
+      "catalogueBrandOrType": "Toshiba",
+      "specValue": "8",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-042",
+    "slug": "midea-top-load-8-kg-042",
+    "name": "Midea Top-Load 8 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Top-Load",
+        "value": "8 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Midea",
+    "attributes": {
+      "catalogueBrandOrType": "Midea",
+      "specValue": "8",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-043",
+    "slug": "midea-top-load-9-kg-043",
+    "name": "Midea Top-Load 9 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Top-Load",
+        "value": "9 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Midea",
+    "attributes": {
+      "catalogueBrandOrType": "Midea",
+      "specValue": "9",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-044",
+    "slug": "lloyd-front-load-7-kg-044",
+    "name": "Lloyd Front-Load 7 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Front-Load",
+        "value": "7 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Lloyd",
+    "attributes": {
+      "catalogueBrandOrType": "Lloyd",
+      "specValue": "7",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-045",
+    "slug": "lloyd-front-load-8-kg-045",
+    "name": "Lloyd Front-Load 8 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Front-Load",
+        "value": "8 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Lloyd",
+    "attributes": {
+      "catalogueBrandOrType": "Lloyd",
+      "specValue": "8",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-046",
+    "slug": "ifb-front-load-6-kg-046",
+    "name": "IFB Front-Load 6 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Front-Load",
+        "value": "6 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "IFB",
+    "attributes": {
+      "catalogueBrandOrType": "IFB",
+      "specValue": "6",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-047",
+    "slug": "ifb-front-load-7-kg-047",
+    "name": "IFB Front-Load 7 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Front-Load",
+        "value": "7 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "IFB",
+    "attributes": {
+      "catalogueBrandOrType": "IFB",
+      "specValue": "7",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-048",
+    "slug": "ifb-front-load-8-kg-048",
+    "name": "IFB Front-Load 8 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Front-Load",
+        "value": "8 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "IFB",
+    "attributes": {
+      "catalogueBrandOrType": "IFB",
+      "specValue": "8",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-049",
+    "slug": "ifb-front-load-9-kg-049",
+    "name": "IFB Front-Load 9 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Front-Load",
+        "value": "9 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "IFB",
+    "attributes": {
+      "catalogueBrandOrType": "IFB",
+      "specValue": "9",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-050",
+    "slug": "whirlpool-front-load-7-kg-050",
+    "name": "Whirlpool Front-Load 7 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Front-Load",
+        "value": "7 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Whirlpool",
+    "attributes": {
+      "catalogueBrandOrType": "Whirlpool",
+      "specValue": "7",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-051",
+    "slug": "whirlpool-front-load-8-kg-051",
+    "name": "Whirlpool Front-Load 8 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Front-Load",
+        "value": "8 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Whirlpool",
+    "attributes": {
+      "catalogueBrandOrType": "Whirlpool",
+      "specValue": "8",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-052",
+    "slug": "toshiba-front-load-7-kg-052",
+    "name": "Toshiba Front-Load 7 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Front-Load",
+        "value": "7 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Toshiba",
+    "attributes": {
+      "catalogueBrandOrType": "Toshiba",
+      "specValue": "7",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-053",
+    "slug": "toshiba-front-load-8-kg-053",
+    "name": "Toshiba Front-Load 8 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Front-Load",
+        "value": "8 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Toshiba",
+    "attributes": {
+      "catalogueBrandOrType": "Toshiba",
+      "specValue": "8",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-054",
+    "slug": "toshiba-front-load-9-kg-054",
+    "name": "Toshiba Front-Load 9 kg",
+    "categoryId": "washing-machines",
+    "categoryPath": [
+      "washing-machines"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Front-Load",
+        "value": "9 kg"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Toshiba",
+    "attributes": {
+      "catalogueBrandOrType": "Toshiba",
+      "specValue": "9",
+      "unit": "kg"
+    },
+    "price": 18499,
+    "originalPrice": 22999
+  },
+  {
+    "id": "ss-055",
+    "slug": "lloyd-single-door-055",
+    "name": "Lloyd Single-Door",
+    "categoryId": "refrigerators",
+    "categoryPath": [
+      "refrigerators"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": true,
+    "isNew": false,
+    "brand": "Lloyd",
+    "attributes": {
+      "catalogueBrandOrType": "Lloyd"
+    },
+    "price": 21999,
+    "originalPrice": 26999
+  },
+  {
+    "id": "ss-056",
+    "slug": "ifb-single-door-056",
+    "name": "IFB Single-Door",
+    "categoryId": "refrigerators",
+    "categoryPath": [
+      "refrigerators"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": true,
+    "isNew": false,
+    "brand": "IFB",
+    "attributes": {
+      "catalogueBrandOrType": "IFB"
+    },
+    "price": 21999,
+    "originalPrice": 26999
+  },
+  {
+    "id": "ss-057",
+    "slug": "whirlpool-single-door-057",
+    "name": "Whirlpool Single-Door",
+    "categoryId": "refrigerators",
+    "categoryPath": [
+      "refrigerators"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Whirlpool",
+    "attributes": {
+      "catalogueBrandOrType": "Whirlpool"
+    },
+    "price": 21999,
+    "originalPrice": 26999
+  },
+  {
+    "id": "ss-058",
+    "slug": "midea-single-door-058",
+    "name": "Midea Single-Door",
+    "categoryId": "refrigerators",
+    "categoryPath": [
+      "refrigerators"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Midea",
+    "attributes": {
+      "catalogueBrandOrType": "Midea"
+    },
+    "price": 21999,
+    "originalPrice": 26999
+  },
+  {
+    "id": "ss-059",
+    "slug": "toshiba-single-door-059",
+    "name": "Toshiba Single-Door",
+    "categoryId": "refrigerators",
+    "categoryPath": [
+      "refrigerators"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Toshiba",
+    "attributes": {
+      "catalogueBrandOrType": "Toshiba"
+    },
+    "price": 21999,
+    "originalPrice": 26999
+  },
+  {
+    "id": "ss-060",
+    "slug": "liebherr-single-door-060",
+    "name": "Liebherr Single-Door",
+    "categoryId": "refrigerators",
+    "categoryPath": [
+      "refrigerators"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Liebherr",
+    "attributes": {
+      "catalogueBrandOrType": "Liebherr"
+    },
+    "price": 21999,
+    "originalPrice": 26999
+  },
+  {
+    "id": "ss-061",
+    "slug": "godrej-single-door-061",
+    "name": "Godrej Single-Door",
+    "categoryId": "refrigerators",
+    "categoryPath": [
+      "refrigerators"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Godrej",
+    "attributes": {
+      "catalogueBrandOrType": "Godrej"
+    },
+    "price": 21999,
+    "originalPrice": 26999
+  },
+  {
+    "id": "ss-062",
+    "slug": "other-brands-single-door-062",
+    "name": "Other Brands Single-Door",
+    "categoryId": "refrigerators",
+    "categoryPath": [
+      "refrigerators"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Other Brands",
+    "attributes": {
+      "catalogueBrandOrType": "Other Brands"
+    },
+    "price": 21999,
+    "originalPrice": 26999
+  },
+  {
+    "id": "ss-063",
+    "slug": "lloyd-double-door-063",
+    "name": "Lloyd Double-Door",
+    "categoryId": "refrigerators",
+    "categoryPath": [
+      "refrigerators"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Lloyd",
+    "attributes": {
+      "catalogueBrandOrType": "Lloyd"
+    },
+    "price": 21999,
+    "originalPrice": 26999
+  },
+  {
+    "id": "ss-064",
+    "slug": "ifb-double-door-064",
+    "name": "IFB Double-Door",
+    "categoryId": "refrigerators",
+    "categoryPath": [
+      "refrigerators"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "IFB",
+    "attributes": {
+      "catalogueBrandOrType": "IFB"
+    },
+    "price": 21999,
+    "originalPrice": 26999
+  },
+  {
+    "id": "ss-065",
+    "slug": "whirlpool-double-door-065",
+    "name": "Whirlpool Double-Door",
+    "categoryId": "refrigerators",
+    "categoryPath": [
+      "refrigerators"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Whirlpool",
+    "attributes": {
+      "catalogueBrandOrType": "Whirlpool"
+    },
+    "price": 21999,
+    "originalPrice": 26999
+  },
+  {
+    "id": "ss-066",
+    "slug": "midea-double-door-066",
+    "name": "Midea Double-Door",
+    "categoryId": "refrigerators",
+    "categoryPath": [
+      "refrigerators"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Midea",
+    "attributes": {
+      "catalogueBrandOrType": "Midea"
+    },
+    "price": 21999,
+    "originalPrice": 26999
+  },
+  {
+    "id": "ss-067",
+    "slug": "toshiba-double-door-067",
+    "name": "Toshiba Double-Door",
+    "categoryId": "refrigerators",
+    "categoryPath": [
+      "refrigerators"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Toshiba",
+    "attributes": {
+      "catalogueBrandOrType": "Toshiba"
+    },
+    "price": 21999,
+    "originalPrice": 26999
+  },
+  {
+    "id": "ss-068",
+    "slug": "liebherr-double-door-068",
+    "name": "Liebherr Double-Door",
+    "categoryId": "refrigerators",
+    "categoryPath": [
+      "refrigerators"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Liebherr",
+    "attributes": {
+      "catalogueBrandOrType": "Liebherr"
+    },
+    "price": 21999,
+    "originalPrice": 26999
+  },
+  {
+    "id": "ss-069",
+    "slug": "godrej-double-door-069",
+    "name": "Godrej Double-Door",
+    "categoryId": "refrigerators",
+    "categoryPath": [
+      "refrigerators"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Godrej",
+    "attributes": {
+      "catalogueBrandOrType": "Godrej"
+    },
+    "price": 21999,
+    "originalPrice": 26999
+  },
+  {
+    "id": "ss-070",
+    "slug": "other-brands-double-door-070",
+    "name": "Other Brands Double-Door",
+    "categoryId": "refrigerators",
+    "categoryPath": [
+      "refrigerators"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Other Brands",
+    "attributes": {
+      "catalogueBrandOrType": "Other Brands"
+    },
+    "price": 21999,
+    "originalPrice": 26999
+  },
+  {
+    "id": "ss-071",
+    "slug": "cloud-split-ac-1-5-ton-071",
+    "name": "Cloud Split AC 1.5 Ton",
+    "categoryId": "air-conditioners",
+    "categoryPath": [
+      "air-conditioners"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Split AC",
+        "value": "1.5 Ton"
+      }
+    ],
+    "availability": "on-request",
+    "featured": true,
+    "isNew": false,
+    "brand": "Cloud",
+    "attributes": {
+      "catalogueBrandOrType": "Cloud",
+      "specValue": "1.5",
+      "unit": "Ton"
+    },
+    "price": 32999,
+    "originalPrice": 39999
+  },
+  {
+    "id": "ss-072",
+    "slug": "cloud-split-ac-1-5-ton-072",
+    "name": "Cloud Split AC 1.5 Ton",
+    "categoryId": "air-conditioners",
+    "categoryPath": [
+      "air-conditioners"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Split AC",
+        "value": "1.5 Ton"
+      }
+    ],
+    "availability": "on-request",
+    "featured": true,
+    "isNew": false,
+    "brand": "Cloud",
+    "attributes": {
+      "catalogueBrandOrType": "Cloud",
+      "specValue": "1.5",
+      "unit": "Ton"
+    },
+    "price": 32999,
+    "originalPrice": 39999
+  },
+  {
+    "id": "ss-073",
+    "slug": "ifb-split-ac-1-5-ton-073",
+    "name": "IFB Split AC 1.5 Ton",
+    "categoryId": "air-conditioners",
+    "categoryPath": [
+      "air-conditioners"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Split AC",
+        "value": "1.5 Ton"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "IFB",
+    "attributes": {
+      "catalogueBrandOrType": "IFB",
+      "specValue": "1.5",
+      "unit": "Ton"
+    },
+    "price": 32999,
+    "originalPrice": 39999
+  },
+  {
+    "id": "ss-074",
+    "slug": "ifb-split-ac-1-5-ton-074",
+    "name": "IFB Split AC 1.5 Ton",
+    "categoryId": "air-conditioners",
+    "categoryPath": [
+      "air-conditioners"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Split AC",
+        "value": "1.5 Ton"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "IFB",
+    "attributes": {
+      "catalogueBrandOrType": "IFB",
+      "specValue": "1.5",
+      "unit": "Ton"
+    },
+    "price": 32999,
+    "originalPrice": 39999
+  },
+  {
+    "id": "ss-075",
+    "slug": "lg-split-ac-1-5-ton-075",
+    "name": "LG Split AC 1.5 Ton",
+    "categoryId": "air-conditioners",
+    "categoryPath": [
+      "air-conditioners"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Split AC",
+        "value": "1.5 Ton"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "LG",
+    "attributes": {
+      "catalogueBrandOrType": "LG",
+      "specValue": "1.5",
+      "unit": "Ton"
+    },
+    "price": 32999,
+    "originalPrice": 39999
+  },
+  {
+    "id": "ss-076",
+    "slug": "midea-split-ac-1-5-ton-076",
+    "name": "Midea Split AC 1.5 Ton",
+    "categoryId": "air-conditioners",
+    "categoryPath": [
+      "air-conditioners"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Split AC",
+        "value": "1.5 Ton"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Midea",
+    "attributes": {
+      "catalogueBrandOrType": "Midea",
+      "specValue": "1.5",
+      "unit": "Ton"
+    },
+    "price": 32999,
+    "originalPrice": 39999
+  },
+  {
+    "id": "ss-077",
+    "slug": "impex-split-ac-1-5-ton-077",
+    "name": "Impex Split AC 1.5 Ton",
+    "categoryId": "air-conditioners",
+    "categoryPath": [
+      "air-conditioners"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Split AC",
+        "value": "1.5 Ton"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Impex",
+    "attributes": {
+      "catalogueBrandOrType": "Impex",
+      "specValue": "1.5",
+      "unit": "Ton"
+    },
+    "price": 32999,
+    "originalPrice": 39999
+  },
+  {
+    "id": "ss-078",
+    "slug": "carrier-split-ac-1-ton-078",
+    "name": "Carrier Split AC 1 Ton",
+    "categoryId": "air-conditioners",
+    "categoryPath": [
+      "air-conditioners"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Split AC",
+        "value": "1 Ton"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Carrier",
+    "attributes": {
+      "catalogueBrandOrType": "Carrier",
+      "specValue": "1",
+      "unit": "Ton"
+    },
+    "price": 32999,
+    "originalPrice": 39999
+  },
+  {
+    "id": "ss-079",
+    "slug": "carrier-split-ac-1-ton-079",
+    "name": "Carrier Split AC 1 Ton",
+    "categoryId": "air-conditioners",
+    "categoryPath": [
+      "air-conditioners"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Split AC",
+        "value": "1 Ton"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Carrier",
+    "attributes": {
+      "catalogueBrandOrType": "Carrier",
+      "specValue": "1",
+      "unit": "Ton"
+    },
+    "price": 32999,
+    "originalPrice": 39999
+  },
+  {
+    "id": "ss-080",
+    "slug": "carrier-split-ac-1-5-ton-080",
+    "name": "Carrier Split AC 1.5 Ton",
+    "categoryId": "air-conditioners",
+    "categoryPath": [
+      "air-conditioners"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Split AC",
+        "value": "1.5 Ton"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Carrier",
+    "attributes": {
+      "catalogueBrandOrType": "Carrier",
+      "specValue": "1.5",
+      "unit": "Ton"
+    },
+    "price": 32999,
+    "originalPrice": 39999
+  },
+  {
+    "id": "ss-081",
+    "slug": "carrier-split-ac-1-5-ton-081",
+    "name": "Carrier Split AC 1.5 Ton",
+    "categoryId": "air-conditioners",
+    "categoryPath": [
+      "air-conditioners"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Split AC",
+        "value": "1.5 Ton"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Carrier",
+    "attributes": {
+      "catalogueBrandOrType": "Carrier",
+      "specValue": "1.5",
+      "unit": "Ton"
+    },
+    "price": 32999,
+    "originalPrice": 39999
+  },
+  {
+    "id": "ss-082",
+    "slug": "voltas-split-ac-1-5-ton-082",
+    "name": "Voltas Split AC 1.5 Ton",
+    "categoryId": "air-conditioners",
+    "categoryPath": [
+      "air-conditioners"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Split AC",
+        "value": "1.5 Ton"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Voltas",
+    "attributes": {
+      "catalogueBrandOrType": "Voltas",
+      "specValue": "1.5",
+      "unit": "Ton"
+    },
+    "price": 32999,
+    "originalPrice": 39999
+  },
+  {
+    "id": "ss-083",
+    "slug": "daikin-split-ac-1-5-ton-083",
+    "name": "Daikin Split AC 1.5 Ton",
+    "categoryId": "air-conditioners",
+    "categoryPath": [
+      "air-conditioners"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Split AC",
+        "value": "1.5 Ton"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Daikin",
+    "attributes": {
+      "catalogueBrandOrType": "Daikin",
+      "specValue": "1.5",
+      "unit": "Ton"
+    },
+    "price": 32999,
+    "originalPrice": 39999
+  },
+  {
+    "id": "ss-084",
+    "slug": "tcl-split-ac-1-ton-084",
+    "name": "TCL Split AC 1 Ton",
+    "categoryId": "air-conditioners",
+    "categoryPath": [
+      "air-conditioners"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Split AC",
+        "value": "1 Ton"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "TCL",
+    "attributes": {
+      "catalogueBrandOrType": "TCL",
+      "specValue": "1",
+      "unit": "Ton"
+    },
+    "price": 32999,
+    "originalPrice": 39999
+  },
+  {
+    "id": "ss-085",
+    "slug": "tcl-split-ac-1-ton-085",
+    "name": "TCL Split AC 1 Ton",
+    "categoryId": "air-conditioners",
+    "categoryPath": [
+      "air-conditioners"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Split AC",
+        "value": "1 Ton"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "TCL",
+    "attributes": {
+      "catalogueBrandOrType": "TCL",
+      "specValue": "1",
+      "unit": "Ton"
+    },
+    "price": 32999,
+    "originalPrice": 39999
+  },
+  {
+    "id": "ss-086",
+    "slug": "tcl-split-ac-1-5-ton-086",
+    "name": "TCL Split AC 1.5 Ton",
+    "categoryId": "air-conditioners",
+    "categoryPath": [
+      "air-conditioners"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Split AC",
+        "value": "1.5 Ton"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "TCL",
+    "attributes": {
+      "catalogueBrandOrType": "TCL",
+      "specValue": "1.5",
+      "unit": "Ton"
+    },
+    "price": 32999,
+    "originalPrice": 39999
+  },
+  {
+    "id": "ss-087",
+    "slug": "tcl-split-ac-1-5-ton-087",
+    "name": "TCL Split AC 1.5 Ton",
+    "categoryId": "air-conditioners",
+    "categoryPath": [
+      "air-conditioners"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Split AC",
+        "value": "1.5 Ton"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "TCL",
+    "attributes": {
+      "catalogueBrandOrType": "TCL",
+      "specValue": "1.5",
+      "unit": "Ton"
+    },
+    "price": 32999,
+    "originalPrice": 39999
+  },
+  {
+    "id": "ss-088",
+    "slug": "akai-split-ac-1-ton-088",
+    "name": "Akai Split AC 1 Ton",
+    "categoryId": "air-conditioners",
+    "categoryPath": [
+      "air-conditioners"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Split AC",
+        "value": "1 Ton"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Akai",
+    "attributes": {
+      "catalogueBrandOrType": "Akai",
+      "specValue": "1",
+      "unit": "Ton"
+    },
+    "price": 32999,
+    "originalPrice": 39999
+  },
+  {
+    "id": "ss-089",
+    "slug": "akai-split-ac-1-5-ton-089",
+    "name": "Akai Split AC 1.5 Ton",
+    "categoryId": "air-conditioners",
+    "categoryPath": [
+      "air-conditioners"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Split AC",
+        "value": "1.5 Ton"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Akai",
+    "attributes": {
+      "catalogueBrandOrType": "Akai",
+      "specValue": "1.5",
+      "unit": "Ton"
+    },
+    "price": 32999,
+    "originalPrice": 39999
+  },
+  {
+    "id": "ss-090",
+    "slug": "onida-split-ac-1-5-ton-090",
+    "name": "Onida Split AC 1.5 Ton",
+    "categoryId": "air-conditioners",
+    "categoryPath": [
+      "air-conditioners"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Split AC",
+        "value": "1.5 Ton"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Onida",
+    "attributes": {
+      "catalogueBrandOrType": "Onida",
+      "specValue": "1.5",
+      "unit": "Ton"
+    },
+    "price": 32999,
+    "originalPrice": 39999
+  },
+  {
+    "id": "ss-091",
+    "slug": "impex-led-television-32-inch-091",
+    "name": "Impex LED Television 32 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "32 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": true,
+    "isNew": false,
+    "brand": "Impex",
+    "attributes": {
+      "catalogueBrandOrType": "Impex",
+      "specValue": "32",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-092",
+    "slug": "impex-led-television-43-inch-092",
+    "name": "Impex LED Television 43 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "43 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": true,
+    "isNew": false,
+    "brand": "Impex",
+    "attributes": {
+      "catalogueBrandOrType": "Impex",
+      "specValue": "43",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-093",
+    "slug": "impex-led-television-55-inch-093",
+    "name": "Impex LED Television 55 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "55 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Impex",
+    "attributes": {
+      "catalogueBrandOrType": "Impex",
+      "specValue": "55",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-094",
+    "slug": "lloyd-led-television-32-inch-094",
+    "name": "Lloyd LED Television 32 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "32 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Lloyd",
+    "attributes": {
+      "catalogueBrandOrType": "Lloyd",
+      "specValue": "32",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-095",
+    "slug": "lloyd-led-television-43-inch-095",
+    "name": "Lloyd LED Television 43 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "43 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Lloyd",
+    "attributes": {
+      "catalogueBrandOrType": "Lloyd",
+      "specValue": "43",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-096",
+    "slug": "lloyd-led-television-55-inch-096",
+    "name": "Lloyd LED Television 55 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "55 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Lloyd",
+    "attributes": {
+      "catalogueBrandOrType": "Lloyd",
+      "specValue": "55",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-097",
+    "slug": "samsung-led-television-32-inch-097",
+    "name": "Samsung LED Television 32 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "32 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Samsung",
+    "attributes": {
+      "catalogueBrandOrType": "Samsung",
+      "specValue": "32",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-098",
+    "slug": "samsung-led-television-43-inch-098",
+    "name": "Samsung LED Television 43 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "43 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Samsung",
+    "attributes": {
+      "catalogueBrandOrType": "Samsung",
+      "specValue": "43",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-099",
+    "slug": "samsung-led-television-55-inch-099",
+    "name": "Samsung LED Television 55 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "55 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Samsung",
+    "attributes": {
+      "catalogueBrandOrType": "Samsung",
+      "specValue": "55",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-100",
+    "slug": "lg-led-television-32-inch-100",
+    "name": "LG LED Television 32 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "32 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "LG",
+    "attributes": {
+      "catalogueBrandOrType": "LG",
+      "specValue": "32",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-101",
+    "slug": "lg-led-television-43-inch-101",
+    "name": "LG LED Television 43 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "43 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "LG",
+    "attributes": {
+      "catalogueBrandOrType": "LG",
+      "specValue": "43",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-102",
+    "slug": "lg-led-television-55-inch-102",
+    "name": "LG LED Television 55 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "55 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "LG",
+    "attributes": {
+      "catalogueBrandOrType": "LG",
+      "specValue": "55",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-103",
+    "slug": "onida-led-television-32-inch-103",
+    "name": "Onida LED Television 32 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "32 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Onida",
+    "attributes": {
+      "catalogueBrandOrType": "Onida",
+      "specValue": "32",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-104",
+    "slug": "onida-led-television-43-inch-104",
+    "name": "Onida LED Television 43 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "43 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Onida",
+    "attributes": {
+      "catalogueBrandOrType": "Onida",
+      "specValue": "43",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-105",
+    "slug": "onida-led-television-55-inch-105",
+    "name": "Onida LED Television 55 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "55 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Onida",
+    "attributes": {
+      "catalogueBrandOrType": "Onida",
+      "specValue": "55",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-106",
+    "slug": "akai-led-television-32-inch-106",
+    "name": "Akai LED Television 32 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "32 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Akai",
+    "attributes": {
+      "catalogueBrandOrType": "Akai",
+      "specValue": "32",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-107",
+    "slug": "akai-led-television-43-inch-107",
+    "name": "Akai LED Television 43 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "43 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Akai",
+    "attributes": {
+      "catalogueBrandOrType": "Akai",
+      "specValue": "43",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-108",
+    "slug": "akai-led-television-55-inch-108",
+    "name": "Akai LED Television 55 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "55 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Akai",
+    "attributes": {
+      "catalogueBrandOrType": "Akai",
+      "specValue": "55",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-109",
+    "slug": "intex-led-television-32-inch-109",
+    "name": "Intex LED Television 32 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "32 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Intex",
+    "attributes": {
+      "catalogueBrandOrType": "Intex",
+      "specValue": "32",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-110",
+    "slug": "intex-led-television-43-inch-110",
+    "name": "Intex LED Television 43 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "43 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Intex",
+    "attributes": {
+      "catalogueBrandOrType": "Intex",
+      "specValue": "43",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-111",
+    "slug": "intex-led-television-55-inch-111",
+    "name": "Intex LED Television 55 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "55 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Intex",
+    "attributes": {
+      "catalogueBrandOrType": "Intex",
+      "specValue": "55",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-112",
+    "slug": "sony-led-television-43-inch-112",
+    "name": "Sony LED Television 43 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "43 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Sony",
+    "attributes": {
+      "catalogueBrandOrType": "Sony",
+      "specValue": "43",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-113",
+    "slug": "sony-led-television-55-inch-113",
+    "name": "Sony LED Television 55 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "55 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Sony",
+    "attributes": {
+      "catalogueBrandOrType": "Sony",
+      "specValue": "55",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-114",
+    "slug": "mi-xiaomi-led-television-32-inch-114",
+    "name": "Mi / Xiaomi LED Television 32 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "32 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Mi / Xiaomi",
+    "attributes": {
+      "catalogueBrandOrType": "Mi / Xiaomi",
+      "specValue": "32",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-115",
+    "slug": "mi-xiaomi-led-television-43-inch-115",
+    "name": "Mi / Xiaomi LED Television 43 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "43 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Mi / Xiaomi",
+    "attributes": {
+      "catalogueBrandOrType": "Mi / Xiaomi",
+      "specValue": "43",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-116",
+    "slug": "mi-xiaomi-led-television-55-inch-116",
+    "name": "Mi / Xiaomi LED Television 55 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "55 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Mi / Xiaomi",
+    "attributes": {
+      "catalogueBrandOrType": "Mi / Xiaomi",
+      "specValue": "55",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-117",
+    "slug": "tcl-led-television-32-inch-117",
+    "name": "TCL LED Television 32 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "32 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "TCL",
+    "attributes": {
+      "catalogueBrandOrType": "TCL",
+      "specValue": "32",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-118",
+    "slug": "tcl-led-television-43-inch-118",
+    "name": "TCL LED Television 43 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "43 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "TCL",
+    "attributes": {
+      "catalogueBrandOrType": "TCL",
+      "specValue": "43",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-119",
+    "slug": "tcl-led-television-55-inch-119",
+    "name": "TCL LED Television 55 inch",
+    "categoryId": "led-tvs",
+    "categoryPath": [
+      "led-tvs"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "LED Television",
+        "value": "55 inch"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "TCL",
+    "attributes": {
+      "catalogueBrandOrType": "TCL",
+      "specValue": "55",
+      "unit": "inch"
+    },
+    "price": 17999,
+    "originalPrice": 24999
+  },
+  {
+    "id": "ss-120",
+    "slug": "air-fryer-2-l-120",
+    "name": "Air Fryer 2 L",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Air Fryer",
+        "value": "2 L"
+      }
+    ],
+    "availability": "on-request",
+    "featured": true,
+    "isNew": false,
+    "attributes": {
+      "specValue": "2",
+      "unit": "L"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-121",
+    "slug": "air-fryer-4-l-121",
+    "name": "Air Fryer 4 L",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Air Fryer",
+        "value": "4 L"
+      }
+    ],
+    "availability": "on-request",
+    "featured": true,
+    "isNew": false,
+    "attributes": {
+      "specValue": "4",
+      "unit": "L"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-122",
+    "slug": "air-fryer-6-l-122",
+    "name": "Air Fryer 6 L",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Air Fryer",
+        "value": "6 L"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "6",
+      "unit": "L"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-123",
+    "slug": "induction-cooktop-induction-stove-123",
+    "name": "Induction Cooktop - Induction Stove",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Induction Stove"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-124",
+    "slug": "gas-stove-2-burner-124",
+    "name": "Gas Stove 2 Burner",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Gas Stove",
+        "value": "2 Burner"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "2",
+      "unit": "Burner"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-125",
+    "slug": "gas-stove-4-burner-125",
+    "name": "Gas Stove 4 Burner",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Gas Stove",
+        "value": "4 Burner"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "4",
+      "unit": "Burner"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-126",
+    "slug": "glass-top-gas-stove-2-burner-126",
+    "name": "Glass-Top Gas Stove 2 Burner",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Glass-Top Gas Stove",
+        "value": "2 Burner"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "2",
+      "unit": "Burner"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-127",
+    "slug": "glass-top-gas-stove-4-burner-127",
+    "name": "Glass-Top Gas Stove 4 Burner",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Glass-Top Gas Stove",
+        "value": "4 Burner"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "4",
+      "unit": "Burner"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-128",
+    "slug": "mixer-grinder-500-w-128",
+    "name": "Mixer Grinder 500 W",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Mixer Grinder",
+        "value": "500 W"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "500",
+      "unit": "W"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-129",
+    "slug": "mixer-grinder-750-w-129",
+    "name": "Mixer Grinder 750 W",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Mixer Grinder",
+        "value": "750 W"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "750",
+      "unit": "W"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-130",
+    "slug": "mixer-grinder-1000-w-130",
+    "name": "Mixer Grinder 1000 W",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Mixer Grinder",
+        "value": "1000 W"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "1000",
+      "unit": "W"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-131",
+    "slug": "nutri-blender-500-w-131",
+    "name": "Nutri Blender 500 W",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Nutri Blender",
+        "value": "500 W"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "500",
+      "unit": "W"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-132",
+    "slug": "venzia-juicer-500-w-132",
+    "name": "Venzia Juicer 500 W",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Juicer",
+        "value": "500 W"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Venzia",
+    "attributes": {
+      "catalogueBrandOrType": "Venzia",
+      "specValue": "500",
+      "unit": "W"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-133",
+    "slug": "otg-oven-17-l-133",
+    "name": "OTG Oven 17 L",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "OTG Oven",
+        "value": "17 L"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "17",
+      "unit": "L"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-134",
+    "slug": "otg-oven-19-l-134",
+    "name": "OTG Oven 19 L",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "OTG Oven",
+        "value": "19 L"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "19",
+      "unit": "L"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-135",
+    "slug": "otg-oven-21-l-135",
+    "name": "OTG Oven 21 L",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "OTG Oven",
+        "value": "21 L"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "21",
+      "unit": "L"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-136",
+    "slug": "pressure-cooker-3-l-136",
+    "name": "Pressure Cooker 3 L",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Pressure Cooker",
+        "value": "3 L"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "3",
+      "unit": "L"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-137",
+    "slug": "pressure-cooker-5-l-137",
+    "name": "Pressure Cooker 5 L",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Pressure Cooker",
+        "value": "5 L"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "5",
+      "unit": "L"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-138",
+    "slug": "electric-kettle-kettle-breakfast-maker-combo-138",
+    "name": "Electric Kettle - Kettle + Breakfast Maker Combo",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Kettle + Breakfast Maker Combo"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-139",
+    "slug": "tea-maker-139",
+    "name": "Tea Maker",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-140",
+    "slug": "kitchen-chimney-60-cm-140",
+    "name": "Kitchen Chimney 60 cm",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Kitchen Chimney",
+        "value": "60 cm"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "60",
+      "unit": "cm"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-141",
+    "slug": "kitchen-chimney-90-cm-141",
+    "name": "Kitchen Chimney 90 cm",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Kitchen Chimney",
+        "value": "90 cm"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "specValue": "90",
+      "unit": "cm"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-142",
+    "slug": "cookware-pans-142",
+    "name": "Cookware - Pans",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Pans"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-143",
+    "slug": "cookware-tawas-143",
+    "name": "Cookware - Tawas",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Tawas"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-144",
+    "slug": "cookware-kadais-144",
+    "name": "Cookware - Kadais",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Kadais"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-145",
+    "slug": "cookware-bowls-145",
+    "name": "Cookware - Bowls",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Bowls"
+    },
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-146",
+    "slug": "twister-146",
+    "name": "Twister",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-147",
+    "slug": "portable-fan-147",
+    "name": "Portable Fan",
+    "categoryId": "small-home-appliances",
+    "categoryPath": [
+      "small-home-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "price": 3499,
+    "originalPrice": 4599
+  },
+  {
+    "id": "ss-148",
+    "slug": "surya-ceiling-fan-148",
+    "name": "Surya Ceiling Fan",
+    "categoryId": "fans",
+    "categoryPath": [
+      "fans"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Surya",
+    "attributes": {
+      "catalogueBrandOrType": "Surya"
+    },
+    "price": 2499,
+    "originalPrice": 3199
+  },
+  {
+    "id": "ss-149",
+    "slug": "impex-ceiling-fan-149",
+    "name": "Impex Ceiling Fan",
+    "categoryId": "fans",
+    "categoryPath": [
+      "fans"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Impex",
+    "attributes": {
+      "catalogueBrandOrType": "Impex"
+    },
+    "price": 2499,
+    "originalPrice": 3199
+  },
+  {
+    "id": "ss-150",
+    "slug": "v-guard-ceiling-fan-150",
+    "name": "V-Guard Ceiling Fan",
+    "categoryId": "fans",
+    "categoryPath": [
+      "fans"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "V-Guard",
+    "attributes": {
+      "catalogueBrandOrType": "V-Guard"
+    },
+    "price": 2499,
+    "originalPrice": 3199
+  },
+  {
+    "id": "ss-151",
+    "slug": "shanti-ceiling-fan-151",
+    "name": "Shanti Ceiling Fan",
+    "categoryId": "fans",
+    "categoryPath": [
+      "fans"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Shanti",
+    "attributes": {
+      "catalogueBrandOrType": "Shanti"
+    },
+    "price": 2499,
+    "originalPrice": 3199
+  },
+  {
+    "id": "ss-152",
+    "slug": "lazer-ceiling-fan-152",
+    "name": "Lazer Ceiling Fan",
+    "categoryId": "fans",
+    "categoryPath": [
+      "fans"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Lazer",
+    "attributes": {
+      "catalogueBrandOrType": "Lazer"
+    },
+    "price": 2499,
+    "originalPrice": 3199
+  },
+  {
+    "id": "ss-153",
+    "slug": "surya-stand-fan-153",
+    "name": "Surya Stand Fan",
+    "categoryId": "fans",
+    "categoryPath": [
+      "fans"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Surya",
+    "attributes": {
+      "catalogueBrandOrType": "Surya"
+    },
+    "price": 2499,
+    "originalPrice": 3199
+  },
+  {
+    "id": "ss-154",
+    "slug": "lazer-stand-fan-154",
+    "name": "Lazer Stand Fan",
+    "categoryId": "fans",
+    "categoryPath": [
+      "fans"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Lazer",
+    "attributes": {
+      "catalogueBrandOrType": "Lazer"
+    },
+    "price": 2499,
+    "originalPrice": 3199
+  },
+  {
+    "id": "ss-155",
+    "slug": "v-guard-stand-fan-155",
+    "name": "V-Guard Stand Fan",
+    "categoryId": "fans",
+    "categoryPath": [
+      "fans"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "V-Guard",
+    "attributes": {
+      "catalogueBrandOrType": "V-Guard"
+    },
+    "price": 2499,
+    "originalPrice": 3199
+  },
+  {
+    "id": "ss-156",
+    "slug": "surya-tower-fan-156",
+    "name": "Surya Tower Fan",
+    "categoryId": "fans",
+    "categoryPath": [
+      "fans"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Surya",
+    "attributes": {
+      "catalogueBrandOrType": "Surya"
+    },
+    "price": 2499,
+    "originalPrice": 3199
+  },
+  {
+    "id": "ss-157",
+    "slug": "v-guard-tower-fan-157",
+    "name": "V-Guard Tower Fan",
+    "categoryId": "fans",
+    "categoryPath": [
+      "fans"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "V-Guard",
+    "attributes": {
+      "catalogueBrandOrType": "V-Guard"
+    },
+    "price": 2499,
+    "originalPrice": 3199
+  },
+  {
+    "id": "ss-158",
+    "slug": "greenchef-tower-fan-158",
+    "name": "Greenchef Tower Fan",
+    "categoryId": "fans",
+    "categoryPath": [
+      "fans"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Greenchef",
+    "attributes": {
+      "catalogueBrandOrType": "Greenchef"
+    },
+    "price": 2499,
+    "originalPrice": 3199
+  },
+  {
+    "id": "ss-159",
+    "slug": "maxx-tower-fan-159",
+    "name": "Maxx Tower Fan",
+    "categoryId": "fans",
+    "categoryPath": [
+      "fans"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Maxx",
+    "attributes": {
+      "catalogueBrandOrType": "Maxx"
+    },
+    "price": 2499,
+    "originalPrice": 3199
+  },
+  {
+    "id": "ss-160",
+    "slug": "premier-tower-fan-160",
+    "name": "Premier Tower Fan",
+    "categoryId": "fans",
+    "categoryPath": [
+      "fans"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Premier",
+    "attributes": {
+      "catalogueBrandOrType": "Premier"
+    },
+    "price": 2499,
+    "originalPrice": 3199
+  },
+  {
+    "id": "ss-161",
+    "slug": "haier-geyser-3-l-161",
+    "name": "Haier Geyser 3 L",
+    "categoryId": "water-heaters",
+    "categoryPath": [
+      "water-heaters"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Geyser",
+        "value": "3 L"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Haier",
+    "attributes": {
+      "catalogueBrandOrType": "Haier",
+      "specValue": "3",
+      "unit": "L"
+    },
+    "price": 6499,
+    "originalPrice": 8999
+  },
+  {
+    "id": "ss-162",
+    "slug": "haier-geyser-5-l-162",
+    "name": "Haier Geyser 5 L",
+    "categoryId": "water-heaters",
+    "categoryPath": [
+      "water-heaters"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Geyser",
+        "value": "5 L"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Haier",
+    "attributes": {
+      "catalogueBrandOrType": "Haier",
+      "specValue": "5",
+      "unit": "L"
+    },
+    "price": 6499,
+    "originalPrice": 8999
+  },
+  {
+    "id": "ss-163",
+    "slug": "haier-geyser-10-l-163",
+    "name": "Haier Geyser 10 L",
+    "categoryId": "water-heaters",
+    "categoryPath": [
+      "water-heaters"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Geyser",
+        "value": "10 L"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Haier",
+    "attributes": {
+      "catalogueBrandOrType": "Haier",
+      "specValue": "10",
+      "unit": "L"
+    },
+    "price": 6499,
+    "originalPrice": 8999
+  },
+  {
+    "id": "ss-164",
+    "slug": "sunys-geyser-3-l-164",
+    "name": "Sunys Geyser 3 L",
+    "categoryId": "water-heaters",
+    "categoryPath": [
+      "water-heaters"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Geyser",
+        "value": "3 L"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Sunys",
+    "attributes": {
+      "catalogueBrandOrType": "Sunys",
+      "specValue": "3",
+      "unit": "L"
+    },
+    "price": 6499,
+    "originalPrice": 8999
+  },
+  {
+    "id": "ss-165",
+    "slug": "sunys-geyser-10-l-165",
+    "name": "Sunys Geyser 10 L",
+    "categoryId": "water-heaters",
+    "categoryPath": [
+      "water-heaters"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Geyser",
+        "value": "10 L"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Sunys",
+    "attributes": {
+      "catalogueBrandOrType": "Sunys",
+      "specValue": "10",
+      "unit": "L"
+    },
+    "price": 6499,
+    "originalPrice": 8999
+  },
+  {
+    "id": "ss-166",
+    "slug": "sunys-geyser-15-l-166",
+    "name": "Sunys Geyser 15 L",
+    "categoryId": "water-heaters",
+    "categoryPath": [
+      "water-heaters"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Geyser",
+        "value": "15 L"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Sunys",
+    "attributes": {
+      "catalogueBrandOrType": "Sunys",
+      "specValue": "15",
+      "unit": "L"
+    },
+    "price": 6499,
+    "originalPrice": 8999
+  },
+  {
+    "id": "ss-167",
+    "slug": "vijay-geyser-3-l-167",
+    "name": "Vijay Geyser 3 L",
+    "categoryId": "water-heaters",
+    "categoryPath": [
+      "water-heaters"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Geyser",
+        "value": "3 L"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Vijay",
+    "attributes": {
+      "catalogueBrandOrType": "Vijay",
+      "specValue": "3",
+      "unit": "L"
+    },
+    "price": 6499,
+    "originalPrice": 8999
+  },
+  {
+    "id": "ss-168",
+    "slug": "vijay-geyser-10-l-168",
+    "name": "Vijay Geyser 10 L",
+    "categoryId": "water-heaters",
+    "categoryPath": [
+      "water-heaters"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Geyser",
+        "value": "10 L"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Vijay",
+    "attributes": {
+      "catalogueBrandOrType": "Vijay",
+      "specValue": "10",
+      "unit": "L"
+    },
+    "price": 6499,
+    "originalPrice": 8999
+  },
+  {
+    "id": "ss-169",
+    "slug": "vijay-geyser-15-l-169",
+    "name": "Vijay Geyser 15 L",
+    "categoryId": "water-heaters",
+    "categoryPath": [
+      "water-heaters"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Geyser",
+        "value": "15 L"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Vijay",
+    "attributes": {
+      "catalogueBrandOrType": "Vijay",
+      "specValue": "15",
+      "unit": "L"
+    },
+    "price": 6499,
+    "originalPrice": 8999
+  },
+  {
+    "id": "ss-170",
+    "slug": "boat-soundbar-180-w-170",
+    "name": "boAt Soundbar 180 W",
+    "categoryId": "audio-systems",
+    "categoryPath": [
+      "audio-systems"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Soundbar",
+        "value": "180 W"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "boAt",
+    "attributes": {
+      "catalogueBrandOrType": "boAt",
+      "specValue": "180",
+      "unit": "W"
+    },
+    "price": 8999,
+    "originalPrice": 11999
+  },
+  {
+    "id": "ss-171",
+    "slug": "boat-soundbar-200-w-171",
+    "name": "boAt Soundbar 200 W",
+    "categoryId": "audio-systems",
+    "categoryPath": [
+      "audio-systems"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Soundbar",
+        "value": "200 W"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "boAt",
+    "attributes": {
+      "catalogueBrandOrType": "boAt",
+      "specValue": "200",
+      "unit": "W"
+    },
+    "price": 8999,
+    "originalPrice": 11999
+  },
+  {
+    "id": "ss-172",
+    "slug": "boat-soundbar-300-w-172",
+    "name": "boAt Soundbar 300 W",
+    "categoryId": "audio-systems",
+    "categoryPath": [
+      "audio-systems"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Soundbar",
+        "value": "300 W"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "boAt",
+    "attributes": {
+      "catalogueBrandOrType": "boAt",
+      "specValue": "300",
+      "unit": "W"
+    },
+    "price": 8999,
+    "originalPrice": 11999
+  },
+  {
+    "id": "ss-173",
+    "slug": "pure-soundbar-400-w-173",
+    "name": "Pure Soundbar 400 W",
+    "categoryId": "audio-systems",
+    "categoryPath": [
+      "audio-systems"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Soundbar",
+        "value": "400 W"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Pure",
+    "attributes": {
+      "catalogueBrandOrType": "Pure",
+      "specValue": "400",
+      "unit": "W"
+    },
+    "price": 8999,
+    "originalPrice": 11999
+  },
+  {
+    "id": "ss-174",
+    "slug": "john-barren-soundbar-200-w-174",
+    "name": "John Barren Soundbar 200 W",
+    "categoryId": "audio-systems",
+    "categoryPath": [
+      "audio-systems"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Soundbar",
+        "value": "200 W"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "John Barren",
+    "attributes": {
+      "catalogueBrandOrType": "John Barren",
+      "specValue": "200",
+      "unit": "W",
+      "notes": "2.1 Channel"
+    },
+    "price": 8999,
+    "originalPrice": 11999
+  },
+  {
+    "id": "ss-175",
+    "slug": "john-barren-soundbar-500-w-175",
+    "name": "John Barren Soundbar 500 W",
+    "categoryId": "audio-systems",
+    "categoryPath": [
+      "audio-systems"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Soundbar",
+        "value": "500 W"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "John Barren",
+    "attributes": {
+      "catalogueBrandOrType": "John Barren",
+      "specValue": "500",
+      "unit": "W",
+      "notes": "2.1 Channel"
+    },
+    "price": 8999,
+    "originalPrice": 11999
+  },
+  {
+    "id": "ss-176",
+    "slug": "zebronics-soundbar-120-w-176",
+    "name": "Zebronics Soundbar 120 W",
+    "categoryId": "audio-systems",
+    "categoryPath": [
+      "audio-systems"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Soundbar",
+        "value": "120 W"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Zebronics",
+    "attributes": {
+      "catalogueBrandOrType": "Zebronics",
+      "specValue": "120",
+      "unit": "W",
+      "notes": "2.1 Channel"
+    },
+    "price": 8999,
+    "originalPrice": 11999
+  },
+  {
+    "id": "ss-177",
+    "slug": "speaker-samsung-soundbar-speaker-177",
+    "name": "Speaker - Samsung Soundbar / Speaker",
+    "categoryId": "audio-systems",
+    "categoryPath": [
+      "audio-systems"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Samsung Soundbar / Speaker"
+    },
+    "price": 8999,
+    "originalPrice": 11999
+  },
+  {
+    "id": "ss-178",
+    "slug": "speaker-newton-sound-box-178",
+    "name": "Speaker - Newton Sound Box",
+    "categoryId": "audio-systems",
+    "categoryPath": [
+      "audio-systems"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Newton Sound Box"
+    },
+    "price": 8999,
+    "originalPrice": 11999
+  },
+  {
+    "id": "ss-179",
+    "slug": "v-guard-stabilizer-179",
+    "name": "V-Guard Stabilizer",
+    "categoryId": "voltage-stabilizers",
+    "categoryPath": [
+      "voltage-stabilizers"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "V-Guard",
+    "attributes": {
+      "catalogueBrandOrType": "V-Guard"
+    },
+    "price": 2199,
+    "originalPrice": 2799
+  },
+  {
+    "id": "ss-180",
+    "slug": "osywood-stabilizer-4-kw-180",
+    "name": "Osywood Stabilizer 4 kW",
+    "categoryId": "voltage-stabilizers",
+    "categoryPath": [
+      "voltage-stabilizers"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Stabilizer",
+        "value": "4 kW"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Osywood",
+    "attributes": {
+      "catalogueBrandOrType": "Osywood",
+      "specValue": "4",
+      "unit": "kW",
+      "notes": "Wide Range"
+    },
+    "price": 2199,
+    "originalPrice": 2799
+  },
+  {
+    "id": "ss-181",
+    "slug": "whirlpool-stabilizer-4-kw-181",
+    "name": "Whirlpool Stabilizer 4 kW",
+    "categoryId": "voltage-stabilizers",
+    "categoryPath": [
+      "voltage-stabilizers"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [
+      {
+        "label": "Stabilizer",
+        "value": "4 kW"
+      }
+    ],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Whirlpool",
+    "attributes": {
+      "catalogueBrandOrType": "Whirlpool",
+      "specValue": "4",
+      "unit": "kW",
+      "notes": "Wide Range"
+    },
+    "price": 2199,
+    "originalPrice": 2799
+  },
+  {
+    "id": "ss-182",
+    "slug": "iron-box-electric-iron-182",
+    "name": "Iron Box - Electric Iron",
+    "categoryId": "electrical-appliances",
+    "categoryPath": [
+      "electrical-appliances"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "attributes": {
+      "catalogueBrandOrType": "Electric Iron"
+    },
+    "price": 1499,
+    "originalPrice": 1999
+  },
+  {
+    "id": "ss-183",
+    "slug": "amazon-basics-led-light-183",
+    "name": "Amazon Basics LED Light",
+    "categoryId": "lighting",
+    "categoryPath": [
+      "lighting"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Amazon Basics",
+    "attributes": {
+      "catalogueBrandOrType": "Amazon Basics"
+    },
+    "price": 899,
+    "originalPrice": 1299
+  },
+  {
+    "id": "ss-184",
+    "slug": "amaze-led-light-184",
+    "name": "AMAZE LED Light",
+    "categoryId": "lighting",
+    "categoryPath": [
+      "lighting"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "AMAZE",
+    "attributes": {
+      "catalogueBrandOrType": "AMAZE"
+    },
+    "price": 899,
+    "originalPrice": 1299
+  },
+  {
+    "id": "ss-185",
+    "slug": "luminous-led-light-185",
+    "name": "Luminous LED Light",
+    "categoryId": "lighting",
+    "categoryPath": [
+      "lighting"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Luminous",
+    "attributes": {
+      "catalogueBrandOrType": "Luminous"
+    },
+    "price": 899,
+    "originalPrice": 1299
+  },
+  {
+    "id": "ss-186",
+    "slug": "amazon-basics-led-bulb-186",
+    "name": "Amazon Basics LED Bulb",
+    "categoryId": "lighting",
+    "categoryPath": [
+      "lighting"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Amazon Basics",
+    "attributes": {
+      "catalogueBrandOrType": "Amazon Basics"
+    },
+    "price": 899,
+    "originalPrice": 1299
+  },
+  {
+    "id": "ss-187",
+    "slug": "amaze-led-bulb-187",
+    "name": "AMAZE LED Bulb",
+    "categoryId": "lighting",
+    "categoryPath": [
+      "lighting"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "AMAZE",
+    "attributes": {
+      "catalogueBrandOrType": "AMAZE"
+    },
+    "price": 899,
+    "originalPrice": 1299
+  },
+  {
+    "id": "ss-188",
+    "slug": "luminous-led-bulb-188",
+    "name": "Luminous LED Bulb",
+    "categoryId": "lighting",
+    "categoryPath": [
+      "lighting"
+    ],
+    "description": "",
+    "images": [],
+    "specifications": [],
+    "availability": "on-request",
+    "featured": false,
+    "isNew": false,
+    "brand": "Luminous",
+    "attributes": {
+      "catalogueBrandOrType": "Luminous"
+    },
+    "price": 899,
+    "originalPrice": 1299
+  }
+]

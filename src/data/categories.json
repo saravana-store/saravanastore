@@ -1,0 +1,86 @@
+[
+  {
+    "id": "mobiles",
+    "name": "Mobiles & Smartphones",
+    "slug": "mobiles",
+    "description": "Explore the latest 5G smartphones, flagship devices, and mobile accessories at best prices."
+  },
+  {
+    "id": "furniture",
+    "name": "Furniture & Living",
+    "slug": "furniture",
+    "description": "Premium solid wood cots, diwan cots, teak beds, sofas, and elegant home furniture."
+  },
+  {
+    "id": "washing-machines",
+    "name": "Washing Machines",
+    "slug": "washing-machines",
+    "description": "Top-load, front-load, and semi-automatic washing machines with cutting-edge smart wash care."
+  },
+  {
+    "id": "refrigerators",
+    "name": "Refrigerators",
+    "slug": "refrigerators",
+    "description": "Single-door, double-door, and frost-free refrigerators with energy-efficient digital inverters."
+  },
+  {
+    "id": "air-conditioners",
+    "name": "Air Conditioners",
+    "slug": "air-conditioners",
+    "description": "Split and inverter air conditioners designed for rapid cooling and maximum energy savings."
+  },
+  {
+    "id": "led-tvs",
+    "name": "Smart LED TVs",
+    "slug": "led-tvs",
+    "description": "Stunning 4K Ultra HD smart televisions with immersive surround audio and bezel-less displays."
+  },
+  {
+    "id": "small-home-appliances",
+    "name": "Kitchen & Small Appliances",
+    "slug": "small-home-appliances",
+    "description": "Mixer grinders, wet grinders, induction cooktops, gas stoves, and essential kitchen aids."
+  },
+  {
+    "id": "fans",
+    "name": "Fans & Air Coolers",
+    "slug": "fans",
+    "description": "High-speed ceiling fans, table fans, pedestal fans, and energy-saving BLDC fans."
+  },
+  {
+    "id": "water-heaters",
+    "name": "Water Heaters & Geysers",
+    "slug": "water-heaters",
+    "description": "Instant water heaters and 5-star storage geysers built for durable thermal insulation."
+  },
+  {
+    "id": "audio-systems",
+    "name": "Audio & Sound Systems",
+    "slug": "audio-systems",
+    "description": "High-bass party speakers, home theaters, soundbars, and wireless sound systems."
+  },
+  {
+    "id": "voltage-stabilizers",
+    "name": "Voltage Stabilizers",
+    "slug": "voltage-stabilizers",
+    "description": "Smart digital voltage stabilizers protecting your AC, refrigerator, and LED TVs."
+  },
+  {
+    "id": "electrical-appliances",
+    "name": "Electrical Appliances",
+    "slug": "electrical-appliances",
+    "description": "Essential electrical home equipment, irons, switches, and household appliances."
+  },
+  {
+    "id": "lighting",
+    "name": "Lighting & Electricals",
+    "slug": "lighting",
+    "description": "Energy-saving LED panel lights, smart ceiling bulbs, and decorative home lighting."
+  },
+  {
+    "id": "inverter-battery",
+    "name": "Inverters & Batteries",
+    "slug": "inverter-battery",
+    "description": "Heavy-duty pure sine wave inverters and tubular power batteries for uninterrupted home backup."
+  }
+]
