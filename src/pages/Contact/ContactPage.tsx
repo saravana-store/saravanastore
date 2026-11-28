@@ -1,6 +1,11 @@
 import { useState, type FormEvent } from "react";
 import { storeConfig } from "../../config/store";
 import { buildWhatsAppUrl } from "../../utils/whatsapp";
+import SEO from "../../components/common/SEO";
+import {
+  generateLocalBusinessSchema,
+  generateBreadcrumbSchema,
+} from "../../utils/schemaGenerators";
 
 import "./ContactPage.css";
 
@@ -22,6 +27,16 @@ function ContactPage() {
   const [formData, setFormData] = useState<ContactFormData>(initialForm);
   const [error, setError] = useState("");
   const [ready, setReady] = useState(false);
+
+  const breadcrumbs = [
+    { name: "Home", path: "/" },
+    { name: "Contact Us", path: "/contact" },
+  ];
+
+  const schemas = [
+    generateLocalBusinessSchema(),
+    generateBreadcrumbSchema(breadcrumbs),
+  ];
 
   const updateField = (
     field: keyof ContactFormData,
@@ -79,7 +94,15 @@ function ContactPage() {
   };
 
   return (
-    <div className="contact-page">
+    <>
+      <SEO
+        title="Contact Saravana Store Jaggampeta | Phone, WhatsApp & Address"
+        description="Visit Saravana Store on Main Road, near HP Petrol Bunk, Satyaveni Peta, Jaggampeta, Andhra Pradesh 533435. Call +91 91331 17272 or enquire on WhatsApp."
+        canonicalPath="/contact"
+        keywords="contact Saravana Store Jaggampeta, Saravan Mobiles contact number, Jaggampeta electronics phone, electronics store address Jaggampeta"
+        schema={schemas}
+      />
+      <div className="contact-page">
       <section className="contact-hero">
         <div className="contact-container">
           <span>WE ARE HERE TO HELP</span>
@@ -311,6 +334,7 @@ function ContactPage() {
         </div>
       </section>
     </div>
+    </>
   );
 }
 

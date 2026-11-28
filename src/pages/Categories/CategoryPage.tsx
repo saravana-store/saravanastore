@@ -8,6 +8,15 @@ import {
   getProductsByCategory,
 } from "../../utils/productHelpers";
 import ProductCard from "../../pages/Home/ProductCard";
+import SEO from "../../components/common/SEO";
+import FAQSection from "../../components/common/FAQSection";
+import { siteFAQs } from "../../data/faqs";
+import { categorySEOData } from "../../data/categorySeo";
+import {
+  generateBreadcrumbSchema,
+  generateFAQSchema,
+} from "../../utils/schemaGenerators";
+import { buildWhatsAppUrl } from "../../utils/whatsapp";
 
 import "./CategoryPage.css";
 
@@ -56,11 +65,15 @@ function CategoryProductsSection({
 
   const hasBrandFilters = brandCounts.length > 1;
 
+  const inverterWhatsAppUrl = buildWhatsAppUrl(
+    `Hello Saravana Store, I am inquiring about Home Inverters and Tubular Batteries at your Jaggampeta showroom. Please share recommended capacities and store offers.`
+  );
+
   return (
     <section className="category-page__section">
       <div className="category-page__products-heading">
         <div>
-          <h2>Products</h2>
+          <h2>Products in {categoryName}</h2>
         </div>
         <span>
           {filteredProducts.length === products.length
@@ -122,12 +135,24 @@ function CategoryProductsSection({
         <div className="category-empty">
           <i className="bi bi-box-seam" aria-hidden="true" />
 
-          <h3>No products available yet</h3>
+          <h3>Available on Custom Showroom Enquiry</h3>
 
           <p>
-            Products in this category will appear here once they are added to
-            the catalogue.
+            We supply leading brands for this category directly through our
+            Jaggampeta showroom. Contact our team on WhatsApp for model
+            availability, capacities, and store deals.
           </p>
+
+          <a
+            href={inverterWhatsAppUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="category-empty__reset"
+            style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", textDecoration: "none" }}
+          >
+            <i className="bi bi-whatsapp" aria-hidden="true" />
+            Enquire for {categoryName} on WhatsApp
+          </a>
         </div>
       ) : filteredProducts.length === 0 ? (
         <div className="category-empty">
@@ -175,6 +200,11 @@ function CategoryPage() {
   if (!categoryPath) {
     return (
       <main className="container category-page">
+        <SEO
+          title="Category Not Found | Saravana Store Jaggampeta"
+          description="The category you are looking for does not exist. Browse our complete product range at Saravana Store, Jaggampeta."
+          robots="noindex, follow"
+        />
         <h1>Category not found</h1>
         <p>The category you are looking for does not exist.</p>
         <Link to="/categories">Browse all categories</Link>
@@ -183,7 +213,6 @@ function CategoryPage() {
   }
 
   const currentCategory = categoryPath[categoryPath.length - 1];
-
   const products = getProductsByCategory(currentCategory.id);
 
   const hasDedicatedProductImages =
@@ -195,73 +224,120 @@ function CategoryPage() {
       ? getCategoryImages(currentCategory.slug)
       : [];
 
+  const seoData = categorySEOData[currentCategory.slug] ?? {
+    title: `${currentCategory.name} in Jaggampeta | Saravana Store`,
+    description: `Explore ${currentCategory.name} at Saravana Store in Jaggampeta, Andhra Pradesh. Check models, specifications, and enquire on WhatsApp for store offers.`,
+    keywords: `${currentCategory.name.toLowerCase()} in Jaggampeta, ${currentCategory.name.toLowerCase()} shop Jaggampeta, Saravana Store Jaggampeta`,
+    localIntro: currentCategory.description,
+  };
+
+  const breadcrumbItems = [
+    { name: "Home", path: "/" },
+    { name: "Categories", path: "/categories" },
+    ...categoryPath.map((item, idx) => ({
+      name: item.name,
+      path: `/category/${categoryPath
+        .slice(0, idx + 1)
+        .map((p) => p.slug)
+        .join("/")}`,
+    })),
+  ];
+
+  const categoryFaqs = siteFAQs[currentCategory.slug] ?? [];
+  const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbItems);
+  const faqSchema = generateFAQSchema(categoryFaqs);
+
+  const schemas = [
+    breadcrumbSchema,
+    ...(faqSchema ? [faqSchema] : []),
+  ];
+
   return (
-    <main className="container category-page">
-      {/* Breadcrumb navigation */}
-      <nav className="category-breadcrumbs" aria-label="Breadcrumb">
-        <Link to="/">Home</Link>
-
-        {categoryPath.map((category, index) => {
-          const path = categoryPath
-            .slice(0, index + 1)
-            .map((item) => item.slug)
-            .join("/");
-
-          const isCurrent = index === categoryPath.length - 1;
-
-          return (
-            <span className="category-breadcrumbs__item" key={category.id}>
-              <i className="bi bi-chevron-right" aria-hidden="true" />
-
-              {isCurrent ? (
-                <span aria-current="page">{category.name}</span>
-              ) : (
-                <Link to={`/category/${path}`}>{category.name}</Link>
-              )}
-            </span>
-          );
-        })}
-      </nav>
-
-      {/* Category heading */}
-      <section className="category-page__header">
-        <h1>{currentCategory.name}</h1>
-
-        {currentCategory.description && <p>{currentCategory.description}</p>}
-      </section>
-
-      {categoryImages.length > 0 && (
-        <section
-          className="category-page__gallery"
-          aria-label={`${currentCategory.name} photos`}
-        >
-          <div className="category-page__gallery-header">
-            <h2>Store Showcase &amp; Photos</h2>
-            <span className="category-page__gallery-count">
-              {categoryImages.length} Real Photos
-            </span>
-          </div>
-          <div className="category-page__gallery-track">
-            {categoryImages.slice(0, 8).map((image, index) => (
-              <div className="category-page__gallery-item" key={image}>
-                <img
-                  src={image}
-                  alt={`${currentCategory.name} item ${index + 1}`}
-                  loading="lazy"
-                />
-              </div>
-            ))}
-          </div>
-        </section>
-      )}
-
-      {/* Products */}
-      <CategoryProductsSection
-        key={currentCategory.id}
-        products={products}
-        categoryName={currentCategory.name}
+    <>
+      <SEO
+        title={seoData.title}
+        description={seoData.description}
+        canonicalPath={`/category/${currentCategory.slug}`}
+        keywords={seoData.keywords}
+        schema={schemas}
       />
-    </main>
+
+      <main className="container category-page">
+        {/* Breadcrumb navigation */}
+        <nav className="category-breadcrumbs" aria-label="Breadcrumb">
+          <Link to="/">Home</Link>
+
+          {categoryPath.map((category, index) => {
+            const path = categoryPath
+              .slice(0, index + 1)
+              .map((item) => item.slug)
+              .join("/");
+
+            const isCurrent = index === categoryPath.length - 1;
+
+            return (
+              <span className="category-breadcrumbs__item" key={category.id}>
+                <i className="bi bi-chevron-right" aria-hidden="true" />
+
+                {isCurrent ? (
+                  <span aria-current="page">{category.name}</span>
+                ) : (
+                  <Link to={`/category/${path}`}>{category.name}</Link>
+                )}
+              </span>
+            );
+          })}
+        </nav>
+
+        {/* Category heading & localized introductory description */}
+        <section className="category-page__header">
+          <h1>{currentCategory.name} in Jaggampeta</h1>
+
+          {seoData.localIntro && <p>{seoData.localIntro}</p>}
+        </section>
+
+        {categoryImages.length > 0 && (
+          <section
+            className="category-page__gallery"
+            aria-label={`${currentCategory.name} showcase photos`}
+          >
+            <div className="category-page__gallery-header">
+              <h2>Store Showcase &amp; Real Photos</h2>
+              <span className="category-page__gallery-count">
+                {categoryImages.length} Real Photos
+              </span>
+            </div>
+            <div className="category-page__gallery-track">
+              {categoryImages.slice(0, 8).map((image, index) => (
+                <div className="category-page__gallery-item" key={image}>
+                  <img
+                    src={image}
+                    alt={`${currentCategory.name} display at Saravana Store Jaggampeta (photo ${index + 1})`}
+                    loading="lazy"
+                  />
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {/* Products Section */}
+        <CategoryProductsSection
+          key={currentCategory.id}
+          products={products}
+          categoryName={currentCategory.name}
+        />
+
+        {/* Category FAQs */}
+        {categoryFaqs.length > 0 && (
+          <FAQSection
+            title={`${currentCategory.name} – Frequently Asked Questions`}
+            subtitle={`Common buyer questions about ${currentCategory.name.toLowerCase()} at our Jaggampeta showroom.`}
+            faqs={categoryFaqs}
+          />
+        )}
+      </main>
+    </>
   );
 }
 

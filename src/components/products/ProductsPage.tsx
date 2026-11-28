@@ -6,6 +6,8 @@ import { categories, products } from "../../utils/productHelpers";
 import type { Product } from "../../types/product.types";
 import type { CategoryNode } from "../../types/category.types";
 import ProductCard from "../../pages/Home/ProductCard";
+import SEO from "../common/SEO";
+import { generateBreadcrumbSchema } from "../../utils/schemaGenerators";
 
 import "./ProductsPage.css";
 
@@ -426,18 +428,38 @@ function ProductsPage() {
     </>
   );
 
-  return (
-    <div className="products-page">
-      {/* Page Hero */}
-      <section className="products-page__hero">
-        <div className="container">
-          <div className="products-page__breadcrumb">
-            <Link to="/">Home</Link>
-            <span>/</span>
-            <span>Products</span>
-          </div>
+  const breadcrumbs = [
+    { name: "Home", path: "/" },
+    { name: "Products", path: "/products" },
+  ];
 
-          <h1>Explore Our Products</h1>
+  const seoTitle = search
+    ? `Search Results for "${search}" | Saravana Store Jaggampeta`
+    : "All Products Catalogue | Saravana Store Jaggampeta";
+
+  const seoDescription = search
+    ? `Search results for ${search} at Saravana Store in Jaggampeta, Andhra Pradesh. Check models, prices, and enquire on WhatsApp.`
+    : "Explore over 230 products across smartphones, solid wood furniture, refrigerators, washing machines, ACs, and electronics at Saravana Store Jaggampeta.";
+
+  return (
+    <>
+      <SEO
+        title={seoTitle}
+        description={seoDescription}
+        canonicalPath={search ? `/products?search=${encodeURIComponent(search)}` : "/products"}
+        schema={generateBreadcrumbSchema(breadcrumbs)}
+      />
+      <div className="products-page">
+        {/* Page Hero */}
+        <section className="products-page__hero">
+          <div className="container">
+            <div className="products-page__breadcrumb">
+              <Link to="/">Home</Link>
+              <span>/</span>
+              <span>Products</span>
+            </div>
+
+            <h1>Explore Our Products</h1>
 
           <p>
             Find the right products for your home and everyday needs.
@@ -678,6 +700,7 @@ function ProductsPage() {
         </div>
       </section>
     </div>
+    </>
   );
 }
 

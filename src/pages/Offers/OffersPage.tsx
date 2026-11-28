@@ -4,6 +4,8 @@ import offersData from "../../data/offers.json";
 import type { Offer } from "../../types/offer.types";
 import { getProductBySlug } from "../../utils/productHelpers";
 import ProductCard from "../Home/ProductCard";
+import SEO from "../../components/common/SEO";
+import { generateBreadcrumbSchema } from "../../utils/schemaGenerators";
 
 import "./OffersPage.css";
 
@@ -24,8 +26,21 @@ function OffersPage() {
         item.product.originalPrice > item.product.price
     );
 
+  const breadcrumbs = [
+    { name: "Home", path: "/" },
+    { name: "Special Offers", path: "/offers" },
+  ];
+
   return (
-    <div className="offers-page">
+    <>
+      <SEO
+        title="Showroom Offers & Festive Deals | Saravana Store Jaggampeta"
+        description="Discover current festive deals and promotional offers on smartphones, electronics, and home appliances at Saravana Store in Jaggampeta, Andhra Pradesh."
+        canonicalPath="/offers"
+        keywords="electronics offers Jaggampeta, mobile offers Jaggampeta, furniture deals Jaggampeta, Saravana Store offers"
+        schema={generateBreadcrumbSchema(breadcrumbs)}
+      />
+      <div className="offers-page">
       <section className="offers-hero">
         <div className="offers-hero-content">
           <span className="offers-eyebrow">
@@ -99,6 +114,7 @@ function OffersPage() {
         )}
       </section>
     </div>
+    </>
   );
 }
 
