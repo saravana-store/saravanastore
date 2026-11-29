@@ -14,10 +14,11 @@
 
 .promotion-card {
   position: relative;
-  min-height: 290px;
+  min-height: 350px;
   padding: 28px;
   display: flex;
   align-items: flex-end;
+  justify-content: flex-start;
   overflow: hidden;
   border-radius: var(--radius-lg);
   background-color: #0b1f3a;
@@ -37,35 +38,6 @@
 .promotion-card__content {
   position: relative;
   z-index: 2;
-}
-
-.promotion-card__eyebrow {
-  display: inline-block;
-  margin-bottom: 8px;
-  padding: 4px 10px;
-  border-radius: 4px;
-  background: rgba(250, 204, 21, 0.2);
-  border: 1px solid rgba(250, 204, 21, 0.4);
-  color: #facc15;
-  font-size: 10.5px;
-  font-weight: 800;
-  letter-spacing: 1.5px;
-}
-
-.promotion-card h3 {
-  margin: 0 0 8px;
-  font-size: 22px;
-  line-height: 1.25;
-  font-weight: 800;
-  color: #ffffff;
-}
-
-.promotion-card p {
-  margin: 0 0 18px;
-  font-size: 13px;
-  line-height: 1.5;
-  color: rgba(255, 255, 255, 0.9);
-  max-width: 90%;
 }
 
 .promotion-card__button {
@@ -110,14 +82,6 @@
   .promotion-card {
     min-height: 250px;
     padding: 20px;
-  }
-
-  .promotion-card h3 {
-    font-size: 19px;
-  }
-
-  .promotion-card p {
-    font-size: 12px;
   }
 
   .promotion-card:last-child {

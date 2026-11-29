@@ -47,7 +47,7 @@ function Footer() {
                 alt="Saravana Store"
                 className="site-footer__logo-image"
               />
-              <span>Saravana Store</span>
+              <span>Saravana Mobiles</span>
             </Link>
 
             <p className="site-footer__description">
@@ -232,7 +232,7 @@ function Footer() {
 
                 <div className="site-footer__map-frame">
                   <iframe
-                    src={`https://maps.google.com/maps?q=${encodeURIComponent(location.address)}&output=embed`}
+                    src={`https://maps.google.com/maps?q=${encodeURIComponent(location.mapQuery)}&output=embed`}
                     title={`Map showing ${location.name}`}
                     loading="lazy"
                     referrerPolicy="strict-origin-when-cross-origin"

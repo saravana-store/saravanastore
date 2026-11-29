@@ -97,7 +97,7 @@ function ContactPage() {
     <>
       <SEO
         title="Contact Saravana Store Jaggampeta | Phone, WhatsApp & Address"
-        description="Visit Saravana Store on Main Road, near HP Petrol Bunk, Satyaveni Peta, Jaggampeta, Andhra Pradesh 533435. Call +91 91331 17272 or enquire on WhatsApp."
+        description="Visit Saravana Store on Main Road, near HP Petrol Bunk, Satyaveni Peta, Jaggampeta, Andhra Pradesh 533435. Call +91 9032345789 or enquire on WhatsApp."
         canonicalPath="/contact"
         keywords="contact Saravana Store Jaggampeta, Saravan Mobiles contact number, Jaggampeta electronics phone, electronics store address Jaggampeta"
         schema={schemas}

@@ -30,7 +30,7 @@ function Header() {
         <Link
           to="/"
           className="store-logo"
-          aria-label="Saravan Mobiles Home"
+          aria-label="Saravana Mobiles Home"
           onClick={closeMobileMenu}
         >
           <img
@@ -41,7 +41,7 @@ function Header() {
 
           <span className="store-logo__content">
             <strong>
-              SARAVAN <span>MOBILES</span>
+              SARAVANA <span>MOBILES</span>
             </strong>
             <small>Mobiles • Furniture • Home Electronics</small>
           </span>
@@ -135,7 +135,7 @@ function Header() {
                   className="mobile-drawer__logo"
                 />
                 <div>
-                  <strong>SARAVAN MOBILES</strong>
+                  <strong>SARAVANA MOBILES</strong>
                   <small>Mobiles &amp; Living Store</small>
                 </div>
               </div>
