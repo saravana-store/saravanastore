@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import "./HeroSlider.css";
@@ -62,53 +61,52 @@ function HeroSlider() {
         role="img"
         aria-label={activeSlide.label}
       >
+        <div className="hero-slide__scrim" aria-hidden="true" />
+
         <div className="container hero-slide__action">
           <div className="hero-slide__buttons">
             <Link to="/categories" className="hero-view-more">
-              Explore Categories
-              <i className="bi bi-grid" aria-hidden="true" />
+              <span>Explore Collections</span>
+              <i className="bi bi-arrow-right" aria-hidden="true" />
             </Link>
 
             <Link to="/offers" className="hero-offers-button">
-              View Offers
-              <i className="bi bi-arrow-right" aria-hidden="true" />
+              <span>View Offers</span>
             </Link>
           </div>
         </div>
 
-        <div className="hero-controls container">
-          <div className="hero-pagination">
-            {slides.map((slide, index) => (
-              <button
-                key={slide.id}
-                type="button"
-                className={`hero-dot ${
-                  activeIndex === index ? "hero-dot--active" : ""
-                }`}
-                onClick={() => setActiveIndex(index)}
-                aria-label={`Show slide ${index + 1}`}
-                aria-current={activeIndex === index ? "true" : undefined}
-              />
-            ))}
-          </div>
+        <button
+          type="button"
+          className="hero-edge-arrow hero-edge-arrow--prev"
+          onClick={showPrevious}
+          aria-label="Previous slide"
+        >
+          <i className="bi bi-chevron-left" aria-hidden="true" />
+        </button>
 
-          <div className="hero-arrows">
-            <button
-              type="button"
-              onClick={showPrevious}
-              aria-label="Previous slide"
-            >
-              <i className="bi bi-chevron-left" aria-hidden="true" />
-            </button>
+        <button
+          type="button"
+          className="hero-edge-arrow hero-edge-arrow--next"
+          onClick={showNext}
+          aria-label="Next slide"
+        >
+          <i className="bi bi-chevron-right" aria-hidden="true" />
+        </button>
 
+        <div className="hero-pagination" aria-label="Hero slide pagination">
+          {slides.map((slide, index) => (
             <button
+              key={slide.id}
               type="button"
-              onClick={showNext}
-              aria-label="Next slide"
-            >
-              <i className="bi bi-chevron-right" aria-hidden="true" />
-            </button>
-          </div>
+              className={`hero-dot ${
+                activeIndex === index ? "hero-dot--active" : ""
+              }`}
+              onClick={() => setActiveIndex(index)}
+              aria-label={`Show slide ${index + 1}`}
+              aria-current={activeIndex === index ? "true" : undefined}
+            />
+          ))}
         </div>
       </div>
     </section>

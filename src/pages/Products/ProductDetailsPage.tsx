@@ -49,18 +49,9 @@ function ProductDetailsPage() {
       (variant) => variant.id === selectedVariantId
     ) ?? product.variants?.[0];
 
-  const currentPrice = selectedVariant?.price ?? product.price;
-  const originalPrice =
-    selectedVariant?.originalPrice ?? product.originalPrice;
-
   const currentAvailability = selectedVariant
     ? (selectedVariant.available ? "in-stock" : "out-of-stock")
     : product.availability;
-
-  const discount =
-    currentPrice && originalPrice && originalPrice > currentPrice
-      ? Math.round(((originalPrice - currentPrice) / originalPrice) * 100)
-      : 0;
 
   const whatsappMessage = buildProductEnquiryMessage(
     product,
@@ -80,13 +71,6 @@ function ProductDetailsPage() {
     });
   };
 
-  const formatPrice = (price: number) =>
-    new Intl.NumberFormat("en-IN", {
-      style: "currency",
-      currency: "INR",
-      maximumFractionDigits: 0,
-    }).format(price);
-
   const availabilityLabel: Record<string, string> = {
     "in-stock": "Available",
     "out-of-stock": "Currently unavailable",
@@ -104,7 +88,7 @@ function ProductDetailsPage() {
     { name: product.name, path: `/product/${product.slug}` },
   ];
 
-  const productSchema = generateProductSchema(product, currentPrice);
+  const productSchema = generateProductSchema(product);
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbs);
 
   const seoTitle = `${product.name} in Jaggampeta | Saravana Store`;
@@ -153,12 +137,6 @@ function ProductDetailsPage() {
                   <div className="product-image-placeholder">
                     {product.name}
                   </div>
-                )}
-
-                {discount > 0 && (
-                  <span className="product-discount-badge">
-                    {discount}% OFF
-                  </span>
                 )}
 
                 {images.length > 1 && (
@@ -213,21 +191,6 @@ function ProductDetailsPage() {
               <p className={`product-availability ${currentAvailability}`}>
                 {availabilityLabel[currentAvailability] ?? currentAvailability}
               </p>
-
-              <div className="product-price">
-                {currentPrice !== undefined ? (
-                  <>
-                    <strong>{formatPrice(currentPrice)}</strong>
-
-                    {originalPrice !== undefined &&
-                      originalPrice > currentPrice && (
-                        <del>{formatPrice(originalPrice)}</del>
-                      )}
-                  </>
-                ) : (
-                  <strong>Price on request</strong>
-                )}
-              </div>
 
               {/* Variants */}
               {product.variants && product.variants.length > 0 && (

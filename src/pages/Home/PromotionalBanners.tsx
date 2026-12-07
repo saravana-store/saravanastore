@@ -1,6 +1,11 @@
 import { Link } from "react-router-dom";
 import { offerImages } from "../../data/offerImages";
+import offersData from "../../data/offers.json";
+import type { Offer } from "../../types/offer.types";
+import { storeConfig } from "../../config/store";
 import "./PromotionalBanners.css";
+
+const offers = offersData as Offer[];
 
 const promotions = [
   {
@@ -24,6 +29,12 @@ const promotions = [
 ];
 
 function PromotionalBanners() {
+  const hasActiveOffer = offers.some((offer) => offer.active === true);
+
+  if (!storeConfig.offers.enabled || !hasActiveOffer) {
+    return null;
+  }
+
   return (
     <section className="promotions-section section">
       <div className="container">

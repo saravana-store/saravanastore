@@ -7,83 +7,102 @@ export function LocalShowroomSection() {
     "Hello! I am planning to visit Saravana Store in Jaggampeta and would like showroom directions and product details."
   );
 
+  const primaryLocation = storeConfig.locations[0];
+  const mapQuery =
+    primaryLocation?.mapQuery ??
+    "Saravana Store, Jaggampeta, Andhra Pradesh 533435";
+
   return (
     <section className="local-showroom section" aria-labelledby="showroom-heading">
       <div className="container">
-        <div className="local-showroom__card">
-          <div className="local-showroom__content">
-            <span className="local-showroom__badge">
-              <i className="bi bi-geo-alt-fill" aria-hidden="true" />
-              VISIT OUR JAGGAMPETA SHOWROOM
-            </span>
+        <h2 id="showroom-heading" className="section-heading section-heading--decorated">
+          Get in Touch
+        </h2>
 
-            <h2 id="showroom-heading" className="local-showroom__title">
-              Your Complete Shopping Destination for Mobiles, Furniture &amp; Appliances
-            </h2>
-
-            <p className="local-showroom__description">
-              Conveniently located on Main Road near the HP Petrol Bunk in Satyaveni Peta,
-              Saravana Store serves families across Jaggampeta, Peddapuram, Kirlampudi,
-              Gandepalli, and the surrounding Kakinada district. Explore the latest 5G
-              smartphones, handcrafted solid wood furniture, and energy-efficient home
-              appliances with authorized brand warranties and transparent local pricing.
-            </p>
-
-            <div className="local-showroom__details">
-              <div className="showroom-detail-item">
-                <i className="bi bi-pin-map" aria-hidden="true" />
-                <div>
-                  <strong>Address</strong>
-                  <span>{storeConfig.contact.address}</span>
-                </div>
+        <div className="get-in-touch__grid">
+          <div className="get-in-touch__info">
+            <div className="get-in-touch__block">
+              <div className="get-in-touch__icon">
+                <i className="bi bi-geo-alt-fill" aria-hidden="true" />
               </div>
-
-              <div className="showroom-detail-item">
-                <i className="bi bi-clock" aria-hidden="true" />
-                <div>
-                  <strong>Showroom Timings</strong>
-                  <span>{storeConfig.contact.workingHours}</span>
-                </div>
-              </div>
-
-              <div className="showroom-detail-item">
-                <i className="bi bi-shield-check" aria-hidden="true" />
-                <div>
-                  <strong>Brand Warranty</strong>
-                  <span>100% Genuine Products with Manufacturer Warranty</span>
-                </div>
+              <div>
+                <h3>Visit Our Store</h3>
+                <p>
+                  Saravana Store,
+                  <br />
+                  {storeConfig.contact.addressLocality}, {storeConfig.contact.addressRegion}
+                </p>
               </div>
             </div>
 
-            <div className="local-showroom__actions">
-              <a
-                href={whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-showroom btn-showroom--whatsapp"
-              >
-                <i className="bi bi-whatsapp" aria-hidden="true" />
-                Enquire on WhatsApp
-              </a>
-
-              <a
-                href={`tel:${storeConfig.contact.phone}`}
-                className="btn-showroom btn-showroom--call"
-              >
-                <i className="bi bi-telephone" aria-hidden="true" />
-                Call Showroom
-              </a>
-
-              <a
-                href="https://maps.google.com/?q=Saravan+Mobiles+Near+HP+Petrol+Bunk+Jaggampeta+Andhra+Pradesh+533435"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-showroom btn-showroom--directions"
-              >
-                <i className="bi bi-compass" aria-hidden="true" />
-                Get Directions
-              </a>
+            <div className="get-in-touch__block">
+              <div className="get-in-touch__icon">
+                <i className="bi bi-telephone-fill" aria-hidden="true" />
+              </div>
+              <div>
+                <h3>Call Us</h3>
+                <a href={`tel:${storeConfig.contact.phone}`} className="get-in-touch__phone">
+                  {storeConfig.contact.displayPhone}
+                </a>
+                <p>Mon - Sun : 9:30 AM - 9:30 PM</p>
+              </div>
             </div>
+
+            <div className="get-in-touch__block">
+              <div className="get-in-touch__icon">
+                <i className="bi bi-chat-dots-fill" aria-hidden="true" />
+              </div>
+              <div>
+                <h3>Follow Us</h3>
+                <div className="get-in-touch__socials">
+                  <a
+                    href={whatsappUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="social-pill social-pill--whatsapp"
+                    aria-label="WhatsApp"
+                    title="Chat on WhatsApp"
+                  >
+                    <i className="bi bi-whatsapp" aria-hidden="true" />
+                  </a>
+                  <a
+                    href={`tel:${storeConfig.contact.phone}`}
+                    className="social-pill social-pill--phone"
+                    aria-label="Call Store"
+                    title="Call Store"
+                  >
+                    <i className="bi bi-telephone-fill" aria-hidden="true" />
+                  </a>
+                  <a
+                    href={`mailto:${storeConfig.contact.email}`}
+                    className="social-pill social-pill--email"
+                    aria-label="Email Store"
+                    title="Email Store"
+                  >
+                    <i className="bi bi-envelope-fill" aria-hidden="true" />
+                  </a>
+                  <a
+                    href={primaryLocation?.mapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="social-pill social-pill--maps"
+                    aria-label="Google Maps Directions"
+                    title="Get Directions"
+                  >
+                    <i className="bi bi-geo-alt-fill" aria-hidden="true" />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="get-in-touch__map">
+            <iframe
+              src={`https://maps.google.com/maps?q=${encodeURIComponent(mapQuery)}&output=embed`}
+              title="Saravana Store Jaggampeta Location Map"
+              loading="lazy"
+              referrerPolicy="strict-origin-when-cross-origin"
+            />
           </div>
         </div>
       </div>

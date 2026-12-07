@@ -1,0 +1,577 @@
+/* ==========================================================================
+   MOBILE DISPLAY REPAIR SERVICE PAGE
+   ========================================================================== */
+
+.repair-page {
+  background: var(--color-background);
+}
+
+/* Section 1: Split-Layout Hero */
+.repair-hero {
+  position: relative;
+  overflow: hidden;
+  padding-block: 56px 64px;
+  background: linear-gradient(135deg, #f4f7fb 0%, #e7f0fb 55%, #ffffff 100%);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.repair-hero__grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 44px;
+}
+
+.repair-hero__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  margin-bottom: 16px;
+  border-radius: var(--radius-full);
+  background: rgba(11, 60, 120, 0.08);
+  border: 1px solid rgba(11, 60, 120, 0.16);
+  color: var(--color-primary);
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+}
+
+.repair-hero__label i {
+  color: var(--color-secondary);
+  font-size: 14px;
+}
+
+.repair-hero__title {
+  margin: 0 0 16px;
+  color: var(--color-heading);
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.6px;
+}
+
+.repair-hero__title span {
+  color: var(--color-secondary);
+}
+
+.repair-hero__subtitle {
+  margin: 0 0 28px;
+  max-width: 540px;
+  color: var(--color-text);
+  font-size: 16.5px;
+  line-height: 1.65;
+}
+
+.repair-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.repair-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 24px;
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  font-weight: 700;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+}
+
+.repair-btn:hover {
+  transform: translateY(-2px);
+}
+
+.repair-btn--orange {
+  background: var(--color-secondary);
+  color: #ffffff;
+  box-shadow: 0 8px 20px -4px rgba(249, 115, 22, 0.42);
+}
+
+.repair-btn--orange:hover {
+  background: #ea580c;
+  box-shadow: 0 12px 24px -4px rgba(249, 115, 22, 0.5);
+}
+
+.repair-btn--navy {
+  background: var(--color-primary);
+  color: #ffffff;
+  box-shadow: 0 8px 20px -4px rgba(11, 60, 120, 0.35);
+}
+
+.repair-btn--navy:hover {
+  background: var(--color-primary-dark);
+  box-shadow: 0 12px 24px -4px rgba(11, 60, 120, 0.45);
+}
+
+.repair-btn--outline-navy {
+  background: #ffffff;
+  color: var(--color-primary);
+  border: 1.5px solid var(--color-primary);
+}
+
+.repair-btn--outline-navy:hover {
+  background: var(--color-surface);
+}
+
+.repair-hero__trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding-top: 18px;
+  border-top: 1px solid #dbe7f5;
+  color: var(--color-muted);
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.repair-hero__trust-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.repair-hero__trust-item i {
+  color: var(--color-primary);
+  font-size: 15px;
+}
+
+/* Right Side: Realistic Before/After Smartphone Visual */
+.repair-hero__visual {
+  position: relative;
+}
+
+.repair-comparison-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  padding: 22px;
+  border-radius: var(--radius-xl);
+  background: #ffffff;
+  border: 1px solid #dbe7f5;
+  box-shadow: var(--shadow-elevated);
+}
+
+.repair-device-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 18px 14px 16px;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
+
+.repair-device-panel--after {
+  background: linear-gradient(180deg, #eff6ff 0%, #f8fbff 100%);
+  border-color: #bfdbfe;
+}
+
+.repair-device-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  margin-bottom: 14px;
+  border-radius: var(--radius-full);
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+}
+
+.repair-device-badge--before {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.repair-device-badge--after {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.repair-device-frame {
+  position: relative;
+  width: 100%;
+  max-width: 195px;
+  aspect-ratio: 3 / 4;
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  padding: 10px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+}
+
+.repair-device-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.repair-device-frame--cracked img {
+  filter: contrast(0.94) brightness(0.96);
+}
+
+.repair-crack-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.92;
+}
+
+.repair-device-caption {
+  margin-top: 12px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-heading);
+  text-align: center;
+}
+
+.repair-comparison-arrow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  background: var(--color-secondary);
+  color: #ffffff;
+  font-size: 18px;
+  box-shadow: 0 6px 16px rgba(249, 115, 22, 0.4);
+  border: 3px solid #ffffff;
+}
+
+/* Section 2: Our Repair Service (Enquiry Categories) */
+.repair-services {
+  padding-block: 64px;
+  background: #ffffff;
+}
+
+.repair-section-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 40px;
+}
+
+.repair-section-eyebrow {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: var(--color-secondary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.repair-section-header h2 {
+  margin: 0 0 12px;
+  color: var(--color-primary);
+  font-size: clamp(26px, 3vw, 34px);
+  font-weight: 800;
+}
+
+.repair-section-header p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 15.5px;
+  line-height: 1.65;
+}
+
+.repair-services__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.repair-service-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-lg);
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.repair-service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+  border-color: #bfdbfe;
+}
+
+.repair-service-card__media {
+  position: relative;
+  height: 180px;
+  padding: 18px;
+  background: linear-gradient(180deg, #f4f7fb 0%, #e7f0fb 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.repair-service-card__media img {
+  max-height: 140px;
+  width: auto;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+}
+
+.repair-service-card__icon-badge {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--color-primary);
+  color: #ffffff;
+  font-size: 18px;
+  box-shadow: 0 4px 12px rgba(11, 60, 120, 0.28);
+}
+
+.repair-service-card__category-pill {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #dbe7f5;
+  color: var(--color-primary);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.repair-service-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px;
+}
+
+.repair-service-card__body h3 {
+  margin: 0 0 8px;
+  color: var(--color-heading);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.repair-service-card__body p {
+  margin: 0 0 18px;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.6;
+  flex: 1;
+}
+
+.repair-service-card__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 11px 16px;
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background-color 0.18s ease;
+}
+
+.repair-service-card__cta:hover {
+  background: var(--color-secondary);
+}
+
+/* Section 3: Repair Enquiry Process */
+.repair-process {
+  padding-block: 60px;
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.repair-process__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.repair-step-card {
+  position: relative;
+  padding: 28px 24px;
+  border-radius: var(--radius-lg);
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+}
+
+.repair-step-card__number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.repair-step-card h3 {
+  margin: 0 0 10px;
+  color: var(--color-heading);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.repair-step-card p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+
+/* Section 4: Local Trust & Jaggampeta CTA Banner */
+.repair-local-cta {
+  padding-block: 60px;
+  background: #ffffff;
+}
+
+.repair-cta-box {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  align-items: center;
+  gap: 32px;
+  padding: 36px 40px;
+  border-radius: var(--radius-xl);
+  background: linear-gradient(125deg, #072754 0%, #0b3c78 65%, #15529e 100%);
+  color: #ffffff;
+  box-shadow: var(--shadow-elevated);
+}
+
+.repair-cta-box__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 12px;
+  margin-bottom: 12px;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.14);
+  color: #fbbf24;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.repair-cta-box h2 {
+  margin: 0 0 12px;
+  color: #ffffff;
+  font-size: clamp(24px, 2.8vw, 32px);
+  font-weight: 800;
+}
+
+.repair-cta-box p {
+  margin: 0 0 18px;
+  color: #dbeafe;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.repair-cta-box__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  color: #e0f2fe;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.repair-cta-box__meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.repair-cta-box__meta i {
+  color: #fb923c;
+}
+
+.repair-cta-box__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.repair-cta-box__actions .repair-btn {
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 1080px) {
+  .repair-services__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .repair-hero__grid,
+  .repair-cta-box {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .repair-process__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .repair-hero {
+    padding-block: 36px 44px;
+  }
+
+  .repair-comparison-card {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 16px;
+  }
+
+  .repair-comparison-arrow {
+    transform: translate(-50%, -50%) rotate(90deg);
+  }
+
+  .repair-services__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .repair-cta-box {
+    padding: 26px 20px;
+  }
+
+  .repair-hero__actions {
+    flex-direction: column;
+  }
+
+  .repair-hero__actions .repair-btn {
+    width: 100%;
+  }
+}

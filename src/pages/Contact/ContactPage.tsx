@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from "react";
 import { storeConfig } from "../../config/store";
 import { buildWhatsAppUrl } from "../../utils/whatsapp";
+import WhyChooseUs from "../../components/home/WhyChooseUs";
 import SEO from "../../components/common/SEO";
 import {
   generateLocalBusinessSchema,
@@ -38,10 +39,7 @@ function ContactPage() {
     generateBreadcrumbSchema(breadcrumbs),
   ];
 
-  const updateField = (
-    field: keyof ContactFormData,
-    value: string
-  ) => {
+  const updateField = (field: keyof ContactFormData, value: string) => {
     setFormData((previous) => ({
       ...previous,
       [field]: value,
@@ -93,6 +91,8 @@ function ContactPage() {
     setReady(true);
   };
 
+  const directWhatsAppUrl = buildWhatsAppUrl(storeConfig.whatsapp.defaultMessage);
+
   return (
     <>
       <SEO
@@ -102,238 +102,255 @@ function ContactPage() {
         keywords="contact Saravana Store Jaggampeta, Saravan Mobiles contact number, Jaggampeta electronics phone, electronics store address Jaggampeta"
         schema={schemas}
       />
+
       <div className="contact-page">
-      <section className="contact-hero">
-        <div className="contact-container">
-          <span>WE ARE HERE TO HELP</span>
-          <h1>Contact Us</h1>
-          <p>
-            Have a question about our products? Get in touch with our team.
-            We are happy to assist you.
-          </p>
-        </div>
-      </section>
-
-      <section className="contact-content contact-container">
-        {/* Contact Information */}
-        <div className="contact-information">
-          <div className="contact-heading">
-            <h2>Get in Touch</h2>
-            <p>
-              Reach out to us for product enquiries and assistance.
-            </p>
-          </div>
-
-          {storeConfig.contact.phone && (
-            <div className="contact-info-item">
-              <div className="contact-info-icon">
-                <i className="bi bi-telephone" style={{ fontSize: 21 }} aria-hidden="true" />
-              </div>
-              <div>
-                <h3>Phone</h3>
-                <a href={`tel:${storeConfig.contact.phone}`}>
-                  {storeConfig.contact.phone}
-                </a>
-              </div>
-            </div>
-          )}
-
-          {storeConfig.contact.email && (
-            <div className="contact-info-item">
-              <div className="contact-info-icon">
-                <i className="bi bi-envelope" style={{ fontSize: 21 }} aria-hidden="true" />
-              </div>
-              <div>
-                <h3>Email</h3>
-                <a href={`mailto:${storeConfig.contact.email}`}>
-                  {storeConfig.contact.email}
-                </a>
-              </div>
-            </div>
-          )}
-
-          {storeConfig.contact.address && (
-            <div className="contact-info-item">
-              <div className="contact-info-icon">
-                <i className="bi bi-geo-alt" style={{ fontSize: 21 }} aria-hidden="true" />
-              </div>
-              <div>
-                <h3>Store Address</h3>
-                <p>{storeConfig.contact.address}</p>
-              </div>
-            </div>
-          )}
-
-          <div className="contact-whatsapp-card">
-            <i className="bi bi-whatsapp" style={{ fontSize: 28 }} aria-hidden="true" />
-            <h3>Prefer WhatsApp?</h3>
-            <p>Contact us directly for quick product enquiries.</p>
-
-            {storeConfig.whatsapp.number &&
-              /^\d{10,15}$/.test(storeConfig.whatsapp.number) && (
-                <a
-                  href={`https://wa.me/${storeConfig.whatsapp.number}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Chat on WhatsApp
-                </a>
-              )}
-          </div>
-        </div>
-
-        {/* Enquiry Form */}
-        <div className="contact-form-card">
-          <h2>Send an Enquiry</h2>
-          <p className="contact-form-description">
-            Fill in the details below. We will prepare your enquiry in WhatsApp.
-          </p>
-
-          <form onSubmit={handleSubmit}>
-            <div className="contact-form-group">
-              <label htmlFor="contact-name">Your Name</label>
-              <input
-                id="contact-name"
-                type="text"
-                placeholder="Enter your name"
-                value={formData.name}
-                onChange={(event) =>
-                  updateField("name", event.target.value)
-                }
-                required
-                maxLength={80}
-              />
-            </div>
-
-            <div className="contact-form-group">
-              <label htmlFor="contact-phone">Phone Number</label>
-              <input
-                id="contact-phone"
-                type="tel"
-                placeholder="Enter your phone number"
-                value={formData.phone}
-                onChange={(event) =>
-                  updateField("phone", event.target.value)
-                }
-                required
-                maxLength={20}
-              />
-            </div>
-
-            <div className="contact-form-group">
-              <label htmlFor="contact-subject">Enquiry Subject</label>
-              <select
-                id="contact-subject"
-                value={formData.subject}
-                onChange={(event) =>
-                  updateField("subject", event.target.value)
-                }
-                required
-              >
-                <option value="">Select a subject</option>
-                <option value="Product Enquiry">Product Enquiry</option>
-                <option value="Price Enquiry">Price Enquiry</option>
-                <option value="Product Availability">
-                  Product Availability
-                </option>
-                <option value="Bulk Order Enquiry">
-                  Bulk Order Enquiry
-                </option>
-                <option value="Other">Other</option>
-              </select>
-            </div>
-
-            <div className="contact-form-group">
-              <label htmlFor="contact-message">Your Message</label>
-              <textarea
-                id="contact-message"
-                placeholder="Write your enquiry here..."
-                rows={5}
-                value={formData.message}
-                onChange={(event) =>
-                  updateField("message", event.target.value)
-                }
-                required
-                maxLength={1000}
-              />
-            </div>
-
-            {error && <p className="contact-form-error">{error}</p>}
-
-            {ready && (
-              <p className="contact-form-success">
-                WhatsApp has been opened with your enquiry. Please press Send
-                in WhatsApp to submit it.
+        {/* Hero Banner */}
+        <section className="contact-hero">
+          <div className="container">
+            <div className="contact-hero__content">
+              <span className="contact-hero__eyebrow">
+                <i className="bi bi-headset" aria-hidden="true" />
+                <span>WE ARE HERE TO HELP</span>
+              </span>
+              <h1>
+                Get in Touch with
+                <span> Saravana Store</span>
+              </h1>
+              <p>
+                Have a question about mobiles, furniture, or home appliances?
+                Reach out to our Jaggampeta showroom team for quick assistance.
               </p>
-            )}
-
-            <button type="submit" className="contact-submit-button">
-              <i className="bi bi-send" style={{ fontSize: 18 }} aria-hidden="true" />
-              Send Enquiry on WhatsApp
-            </button>
-          </form>
-
-          <p className="contact-privacy-note">
-            Your enquiry is prepared in WhatsApp. It is not submitted until
-            you press Send.
-          </p>
-        </div>
-      </section>
-
-      {/* Store Locations */}
-      <section className="contact-branches-section">
-        <div className="contact-container">
-          <div className="contact-branches-heading">
-            <span>VISIT IN PERSON</span>
-            <h2>Our Store Locations</h2>
-            <p>Walk in to explore products firsthand and experience our personalized store assistance.</p>
+              <span className="contact-hero__accent" aria-hidden="true" />
+            </div>
           </div>
+        </section>
 
-          <div className="contact-branches-grid">
-            {storeConfig.locations.map((branch) => (
-              <div className="contact-branch-card" key={branch.id}>
-                <div className="contact-branch-header">
-                  <div>
-                    <h3>{branch.name}</h3>
-                    <p>{branch.description}</p>
+        {/* Main 2-Column Contact Content */}
+        <section className="contact-main section">
+          <div className="container">
+            <div className="contact-content">
+              {/* Left Column: Contact Details */}
+              <div className="contact-information">
+                <div className="contact-heading">
+                  <span className="contact-heading__label">SHOWROOM SUPPORT</span>
+                  <h2>Contact Details</h2>
+                  <p>
+                    Call, email, or visit our showroom in Jaggampeta during
+                    working hours.
+                  </p>
+                </div>
+
+                <div className="contact-info-grid">
+                  {storeConfig.contact.phone && (
+                    <div className="contact-info-card">
+                      <div className="contact-info-icon">
+                        <i className="bi bi-telephone-fill" aria-hidden="true" />
+                      </div>
+                      <div>
+                        <h3>Phone</h3>
+                        <a href={`tel:${storeConfig.contact.phone}`}>
+                          {storeConfig.contact.displayPhone}
+                        </a>
+                      </div>
+                    </div>
+                  )}
+
+                  {storeConfig.contact.email && (
+                    <div className="contact-info-card">
+                      <div className="contact-info-icon">
+                        <i className="bi bi-envelope-fill" aria-hidden="true" />
+                      </div>
+                      <div>
+                        <h3>Email</h3>
+                        <a href={`mailto:${storeConfig.contact.email}`}>
+                          {storeConfig.contact.email}
+                        </a>
+                      </div>
+                    </div>
+                  )}
+
+                  {storeConfig.contact.address && (
+                    <div className="contact-info-card">
+                      <div className="contact-info-icon">
+                        <i className="bi bi-geo-alt-fill" aria-hidden="true" />
+                      </div>
+                      <div>
+                        <h3>Showroom Address</h3>
+                        <p>{storeConfig.contact.address}</p>
+                      </div>
+                    </div>
+                  )}
+
+                  {storeConfig.contact.workingHours && (
+                    <div className="contact-info-card">
+                      <div className="contact-info-icon">
+                        <i className="bi bi-clock-fill" aria-hidden="true" />
+                      </div>
+                      <div>
+                        <h3>Working Hours</h3>
+                        <p>{storeConfig.contact.workingHours}</p>
+                      </div>
+                    </div>
+                  )}
+                </div>
+
+                <div className="contact-whatsapp-card">
+                  <div className="contact-whatsapp-card__icon">
+                    <i className="bi bi-whatsapp" aria-hidden="true" />
                   </div>
-                  <span className="contact-branch-badge">
-                    <i className="bi bi-shop" aria-hidden="true" />
-                  </span>
+                  <div>
+                    <h3>Quick WhatsApp Enquiry</h3>
+                    <p>
+                      Chat directly with our showroom team for product
+                      availability and recommendations.
+                    </p>
+                    <a
+                      href={directWhatsAppUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="contact-whatsapp-btn"
+                    >
+                      <i className="bi bi-whatsapp" aria-hidden="true" />
+                      <span>Chat on WhatsApp</span>
+                    </a>
+                  </div>
                 </div>
-
-                <div className="contact-branch-info">
-                  <p>
-                    <i className="bi bi-geo-alt" aria-hidden="true" />
-                    <span>{branch.address}</span>
-                  </p>
-                  <p>
-                    <i className="bi bi-clock" aria-hidden="true" />
-                    <span>{branch.timing}</span>
-                  </p>
-                  <p>
-                    <i className="bi bi-telephone" aria-hidden="true" />
-                    <span>{branch.phone}</span>
-                  </p>
-                </div>
-
-                {branch.mapsUrl && (
-                  <a
-                    href={branch.mapsUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="contact-branch-map-btn"
-                  >
-                    <span>Open in Google Maps</span>
-                    <i className="bi bi-arrow-up-right" aria-hidden="true" />
-                  </a>
-                )}
               </div>
-            ))}
+
+              {/* Right Column: Enquiry Form */}
+              <div className="contact-form-card">
+                <div className="contact-form-card__header">
+                  <i className="bi bi-chat-square-text-fill" aria-hidden="true" />
+                  <h2>Send Us a Message</h2>
+                </div>
+
+                <form className="contact-form" onSubmit={handleSubmit}>
+                  <p className="contact-form-description">
+                    Fill in your details below and we will open WhatsApp with
+                    your message ready to send to our team.
+                  </p>
+
+                  <div className="contact-form__row">
+                    <div className="contact-form__field">
+                      <label htmlFor="contact-name">Your Name</label>
+                      <input
+                        id="contact-name"
+                        type="text"
+                        placeholder="Enter your name"
+                        value={formData.name}
+                        onChange={(e) => updateField("name", e.target.value)}
+                      />
+                    </div>
+
+                    <div className="contact-form__field">
+                      <label htmlFor="contact-phone">Phone Number</label>
+                      <input
+                        id="contact-phone"
+                        type="tel"
+                        placeholder="+91 98765 43210"
+                        value={formData.phone}
+                        onChange={(e) => updateField("phone", e.target.value)}
+                      />
+                    </div>
+                  </div>
+
+                  <div className="contact-form__field">
+                    <label htmlFor="contact-subject">Subject</label>
+                    <input
+                      id="contact-subject"
+                      type="text"
+                      placeholder="e.g., Product availability, Furniture enquiry"
+                      value={formData.subject}
+                      onChange={(e) => updateField("subject", e.target.value)}
+                    />
+                  </div>
+
+                  <div className="contact-form__field">
+                    <label htmlFor="contact-message">Message</label>
+                    <textarea
+                      id="contact-message"
+                      rows={4}
+                      placeholder="Write your enquiry here..."
+                      value={formData.message}
+                      onChange={(e) => updateField("message", e.target.value)}
+                    />
+                  </div>
+
+                  {error && (
+                    <p className="contact-form__error" role="alert">
+                      {error}
+                    </p>
+                  )}
+
+                  {ready && (
+                    <p className="contact-form__success" role="status">
+                      WhatsApp has been opened with your enquiry!
+                    </p>
+                  )}
+
+                  <button type="submit" className="contact-form__submit">
+                    <i className="bi bi-whatsapp" aria-hidden="true" />
+                    <span>Send Enquiry via WhatsApp</span>
+                  </button>
+                </form>
+              </div>
+            </div>
           </div>
-        </div>
-      </section>
-    </div>
+        </section>
+
+        {/* Showroom Locations */}
+        <section className="contact-locations section">
+          <div className="container">
+            <h2 className="section-heading section-heading--decorated">
+              Visit Our Showrooms
+            </h2>
+
+            <div className="contact-locations__grid">
+              {storeConfig.locations.map((location) => (
+                <article className="contact-location-card" key={location.id}>
+                  <div className="contact-location-card__map">
+                    <iframe
+                      src={`https://maps.google.com/maps?q=${encodeURIComponent(location.mapQuery)}&output=embed`}
+                      title={`Map showing ${location.name}`}
+                      loading="lazy"
+                      referrerPolicy="strict-origin-when-cross-origin"
+                    />
+                  </div>
+
+                  <div className="contact-location-card__body">
+                    <h3>{location.name}</h3>
+                    <p className="contact-location-card__desc">
+                      {location.description}
+                    </p>
+                    <p className="contact-location-card__meta">
+                      <i className="bi bi-geo-alt-fill" aria-hidden="true" />
+                      <span>{location.address}</span>
+                    </p>
+                    <p className="contact-location-card__meta">
+                      <i className="bi bi-clock-fill" aria-hidden="true" />
+                      <span>{location.timing}</span>
+                    </p>
+
+                    {location.mapsUrl && (
+                      <a
+                        href={location.mapsUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="contact-location-card__btn"
+                      >
+                        <span>Get Directions</span>
+                        <i className="bi bi-arrow-up-right" aria-hidden="true" />
+                      </a>
+                    )}
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <WhyChooseUs />
+      </div>
     </>
   );
 }

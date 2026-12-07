@@ -1,5 +1,3 @@
-
-import { useRef } from "react";
 import { Link } from "react-router-dom";
 import {
   categories,
@@ -7,7 +5,7 @@ import {
 } from "../../utils/productHelpers";
 import "./CategoryShortcuts.css";
 
-const categoryIcons = {
+const categoryIcons: Record<string, string> = {
   mobiles: "bi-phone",
   furniture: "bi-house",
   "washing-machines": "bi-water",
@@ -25,122 +23,58 @@ const categoryIcons = {
 };
 
 function CategoryShortcuts() {
-  const scrollerRef = useRef<HTMLDivElement>(null);
-
-  const scrollCategories = (direction: "left" | "right") => {
-    if (!scrollerRef.current) return;
-
-    scrollerRef.current.scrollBy({
-      left: direction === "left" ? -350 : 350,
-      behavior: "smooth",
-    });
-  };
+  const featuredCategories = categories.slice(0, 7);
 
   return (
-    <section className="category-scroller section">
+    <section className="category-showcase section">
       <div className="container">
+        <h2 className="section-heading section-heading--decorated">
+          Shop by Category
+        </h2>
 
-        {/* Section heading */}
-        <div className="category-scroller__heading">
-          <div>
-            <span className="category-scroller__eyebrow">
-              EXPLORE OUR COLLECTION
-            </span>
+        <div className="category-showcase__grid">
+          {featuredCategories.map((category) => {
+            const iconClass = categoryIcons[category.id] ?? "bi-plug";
+            const imgSrc =
+              category.image ||
+              getCategoryImages(category.slug)[0] ||
+              `/images/categories/${category.slug}.webp`;
 
-            <h2 className="section-heading">
-              Shop by Category
-            </h2>
-
-            <p className="section-description">
-              Explore our complete range of products.
-            </p>
-          </div>
-
-          <Link
-            to="/categories"
-            className="category-scroller__view-all"
-          >
-            View All
-            <i className="bi bi-chevron-right" style={{ fontSize: 17 }} aria-hidden="true" />
-          </Link>
-        </div>
-
-        {/* Horizontal category scroller */}
-        <div className="category-scroller__wrapper">
-
-          {/* Previous arrow */}
-          <button
-            type="button"
-            className="category-scroller__arrow category-scroller__arrow--left"
-            onClick={() => scrollCategories("left")}
-            aria-label="Scroll categories left"
-          >
-            <i className="bi bi-chevron-left" style={{ fontSize: 22 }} aria-hidden="true" />
-          </button>
-
-          {/* Category track */}
-          <div
-            className="category-scroller__track"
-            ref={scrollerRef}
-          >
-            {categories.map((category) => {
-              const iconClass =
-                categoryIcons[
-                  category.id as keyof typeof categoryIcons
-                ] ?? "bi-plug";
-
-              return (
-                <Link
-                  to={`/category/${category.slug}`}
-                  className="category-circle-item"
-                  key={category.id}
-                >
-                  <div className="category-circle-item__image">
-
-                    {/* Fallback icon */}
-                    <span className="category-circle-item__fallback">
-                      <i className={`bi ${iconClass}`} style={{ fontSize: 38 }} aria-hidden="true" />
-                    </span>
-
-                    {/* Actual image will be added later */}
-                    <img
-                      className={
-                        category.slug === "mobiles"
-                          ? "category-thumb--mobile"
-                          : undefined
-                      }
-                      src={
-                        category.image ||
-                        getCategoryImages(category.slug)[0] ||
-                        `/images/categories/${category.slug}.webp`
-                      }
-                      alt={category.name}
-                      loading="lazy"
-                      onError={(event) => {
-                        event.currentTarget.style.display = "none";
-                      }}
-                    />
-
-                  </div>
-
-                  <span className="category-circle-item__name">
-                    {category.name}
+            return (
+              <Link
+                to={`/category/${category.slug}`}
+                className="category-card"
+                key={category.id}
+              >
+                <div className="category-card__media">
+                  <span className="category-card__fallback" aria-hidden="true">
+                    <i className={`bi ${iconClass}`} />
                   </span>
-                </Link>
-              );
-            })}
-          </div>
+                  <img
+                    className={
+                      category.slug === "mobiles"
+                        ? "category-thumb--mobile"
+                        : undefined
+                    }
+                    src={imgSrc}
+                    alt={category.name}
+                    loading="lazy"
+                    onError={(event) => {
+                      event.currentTarget.style.display = "none";
+                    }}
+                  />
+                </div>
+                <span className="category-card__name">{category.name}</span>
+              </Link>
+            );
+          })}
 
-          {/* Next arrow */}
-          <button
-            type="button"
-            className="category-scroller__arrow category-scroller__arrow--right"
-            onClick={() => scrollCategories("right")}
-            aria-label="Scroll categories right"
-          >
-            <i className="bi bi-chevron-right" style={{ fontSize: 22 }} aria-hidden="true" />
-          </button>
-
+          <Link to="/categories" className="category-card category-card--more">
+            <div className="category-card__media category-card__media--more">
+              <i className="bi bi-grid-fill" aria-hidden="true" />
+            </div>
+            <span className="category-card__name">More</span>
+          </Link>
         </div>
       </div>
     </section>

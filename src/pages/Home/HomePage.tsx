@@ -1,12 +1,11 @@
 import HeroSlider from "./HeroSlider";
 import CategoryShortcuts from "./CategoryShortcuts";
-import FeaturedProducts from "./FeaturedProducts";
+import DisplayRepairBanner from "../../components/home/DisplayRepairBanner";
 import PromotionalBanners from "./PromotionalBanners";
 import ProductCatalogueSection from "./ProductCatalogueSection";
 import WhyChooseUs from "../../components/home/WhyChooseUs";
-import CustomerReviews from "../../components/home/CustomerReviews";
+import NewsletterSection from "../../components/home/NewsletterSection";
 import LocalShowroomSection from "../../components/home/LocalShowroomSection";
-import FAQSection from "../../components/common/FAQSection";
 import SEO from "../../components/common/SEO";
 import { siteFAQs } from "../../data/faqs";
 import {
@@ -43,17 +42,12 @@ function HomePage() {
 
       <HeroSlider />
       <CategoryShortcuts />
-      <FeaturedProducts />
-      <LocalShowroomSection />
+      <DisplayRepairBanner />
       <PromotionalBanners />
       <ProductCatalogueSection />
       <WhyChooseUs />
-      <FAQSection
-        title="Frequently Asked Questions about Saravana Store"
-        subtitle="Learn more about our showroom location in Jaggampeta, product categories, warranty, and enquiry process."
-        faqs={siteFAQs.homepage}
-      />
-      <CustomerReviews />
+      <NewsletterSection />
+      <LocalShowroomSection />
     </>
   );
 }

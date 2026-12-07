@@ -12,11 +12,11 @@
 }
 
 .main-header__inner {
-  min-height: 84px;
+  min-height: 76px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 24px;
 }
 
 /* ==========================================================================
@@ -26,7 +26,7 @@
 .store-logo {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 12px;
   flex-shrink: 0;
   text-decoration: none;
   transition: opacity 0.2s ease;
@@ -37,36 +37,36 @@
 }
 
 .store-logo__image {
-  width: 54px;
-  height: 54px;
+  width: 48px;
+  height: 48px;
   flex-shrink: 0;
   border-radius: 12px;
   object-fit: cover;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 2px 8px rgba(11, 60, 120, 0.12);
 }
 
 .store-logo__content {
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: 1px;
 }
 
 .store-logo__content strong {
-  color: #0b1f3a;
-  font-size: 22px;
+  color: var(--color-primary);
+  font-size: 20px;
   font-weight: 800;
   letter-spacing: -0.3px;
-  line-height: 1.1;
+  line-height: 1.05;
   white-space: nowrap;
 }
 
 .store-logo__content strong span {
-  color: #e6a900;
+  color: var(--color-secondary);
 }
 
 .store-logo__content small {
   color: var(--color-muted);
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 500;
   white-space: nowrap;
 }
@@ -76,15 +76,15 @@
    ========================================================================== */
 
 .header-search {
-  height: 46px;
-  max-width: 480px;
+  height: 42px;
+  max-width: 300px;
   flex: 1;
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 0 4px 0 14px;
-  background: #f8fafc;
-  border: 1.5px solid #e2e8f0;
+  gap: 8px;
+  padding: 0 4px 0 16px;
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
   border-radius: var(--radius-full);
   color: var(--color-muted);
   transition: all 0.2s ease;
@@ -93,13 +93,7 @@
 .header-search:focus-within {
   background: #ffffff;
   border-color: var(--color-primary);
-  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.12);
-}
-
-.header-search i {
-  font-size: 16px;
-  color: #64748b;
-  flex-shrink: 0;
+  box-shadow: 0 0 0 3px rgba(11, 60, 120, 0.1);
 }
 
 .header-search input {
@@ -109,7 +103,7 @@
   outline: 0;
   background: transparent;
   color: var(--color-heading);
-  font-size: 14px;
+  font-size: 13.5px;
 }
 
 .header-search input::placeholder {
@@ -124,19 +118,19 @@
   place-items: center;
   border: 0;
   border-radius: 50%;
-  background: var(--color-primary);
-  color: #ffffff;
-  transition: transform 0.15s ease, background 0.15s ease;
+  background: transparent;
+  color: #64748b;
+  transition: transform 0.15s ease, color 0.15s ease, background 0.15s ease;
 }
 
 .header-search button i {
-  color: #ffffff;
-  font-size: 14px;
+  color: inherit;
+  font-size: 15px;
 }
 
 .header-search button:hover {
-  background: var(--color-primary-dark);
-  transform: scale(1.05);
+  background: var(--color-primary);
+  color: #ffffff;
 }
 
 /* ==========================================================================
@@ -175,12 +169,12 @@
 .nav-link.active::after {
   content: "";
   position: absolute;
-  bottom: -2px;
-  left: 4px;
-  right: 4px;
+  bottom: -4px;
+  left: 2px;
+  right: 2px;
   height: 2.5px;
   border-radius: 2px;
-  background: var(--color-primary);
+  background: var(--color-secondary);
 }
 
 .nav-badge {

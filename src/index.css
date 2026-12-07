@@ -74,15 +74,37 @@ p {
 /* Common Layout */
 
 .section {
-  padding-block: 72px;
+  padding-block: 52px;
 }
 
 .section-heading {
-  font-size: clamp(26px, 3.2vw, 40px);
+  font-size: clamp(24px, 2.6vw, 32px);
   font-weight: 800;
   color: var(--color-heading);
-  letter-spacing: -0.5px;
+  letter-spacing: -0.4px;
   margin-bottom: 8px;
+}
+
+.section-heading--decorated {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.section-heading--decorated::before,
+.section-heading--decorated::after {
+  content: "";
+  flex: 1;
+  max-width: 260px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #cbd5e1);
+}
+
+.section-heading--decorated::after {
+  background: linear-gradient(90deg, #cbd5e1, transparent);
 }
 
 .section-description {

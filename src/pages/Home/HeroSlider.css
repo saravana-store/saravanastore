@@ -3,41 +3,48 @@
    ========================================= */
 
 .hero-section {
-  padding: 80px 0 0;
+  padding: 0;
   background: #ffffff;
 }
 
-/* Container for slide content */
-.hero-slide .container {
-  width: min(100% - 32px, 1440px);
-  max-width: 1440px;
-}
-
-/* Main slide */
 .hero-slide {
   position: relative;
   width: 100%;
   aspect-ratio: 3 / 1;
-  min-height: 0;
+  min-height: 260px;
+  max-height: 520px;
   overflow: hidden;
-  background-color: #25123f;
+  background-color: #0b3c78;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
-.hero-slide--blue { background-color: #183a65; }
+.hero-slide--blue { background-color: #0b3c78; }
 .hero-slide--gold { background-color: #72521d; }
 .hero-slide--green { background-color: #174b3d; }
 
-/* LEFT SIDE BUTTONS */
-.hero-slide__action {
+.hero-slide__scrim {
   position: absolute;
   inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(7, 39, 84, 0.25) 0%,
+    rgba(7, 39, 84, 0.05) 45%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+/* LEFT SIDE BUTTONS */
+.hero-slide__action {
+  position: relative;
+  z-index: 3;
+  height: 100%;
   display: flex;
   align-items: flex-end;
   justify-content: flex-start;
-  padding-bottom: 75px;
+  padding-bottom: 52px;
   pointer-events: none;
 }
 
@@ -49,77 +56,100 @@
   pointer-events: auto;
 }
 
-/* Primary button */
+/* Primary Orange CTA matching reference */
 .hero-view-more {
-  min-height: 46px;
+  min-height: 44px;
   padding: 0 22px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
-  border: 1px solid #ffd21f;
+  gap: 8px;
+  border: 0;
   border-radius: 999px;
-  background: #ffd21f;
-  color: #171717;
+  background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+  color: #ffffff;
   text-decoration: none;
-  box-shadow: 0 6px 18px rgba(32, 12, 38, 0.2);
-  font-size: 13px;
-  font-weight: 800;
-  transition: all 0.2s ease;
+  box-shadow: 0 6px 18px rgba(249, 115, 22, 0.35);
+  font-size: 13.5px;
+  font-weight: 700;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
 }
 
 .hero-view-more:hover {
-  background: #ffe15a;
-  border-color: #ffe15a;
-  color: #171717;
+  filter: brightness(1.06);
+  color: #ffffff;
   transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(249, 115, 22, 0.45);
 }
 
-/* Secondary button */
+/* Secondary Glass CTA */
 .hero-offers-button {
-  min-height: 46px;
-  padding: 0 22px;
+  min-height: 44px;
+  padding: 0 20px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
-  border: 1px solid rgba(255, 255, 255, 0.85);
+  gap: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
   border-radius: 999px;
-  background: rgba(37, 18, 63, 0.55);
+  background: rgba(11, 60, 120, 0.65);
   color: #ffffff;
   text-decoration: none;
   backdrop-filter: blur(6px);
-  font-size: 13px;
-  font-weight: 800;
+  font-size: 13.5px;
+  font-weight: 700;
   transition: all 0.2s ease;
 }
 
 .hero-offers-button:hover {
   background: #ffffff;
-  color: #25123f;
+  color: var(--color-primary);
   transform: translateY(-2px);
 }
 
-/* SLIDER CONTROLS */
-.hero-controls {
+/* EDGE ARROWS */
+.hero-edge-arrow {
   position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
   z-index: 5;
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  min-height: 54px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  pointer-events: none;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  background: rgba(11, 34, 57, 0.38);
+  color: #ffffff;
+  backdrop-filter: blur(4px);
+  cursor: pointer;
+  transition: all 0.2s ease;
 }
 
-.hero-pagination,
-.hero-arrows {
+.hero-edge-arrow:hover {
+  background: #ffffff;
+  color: var(--color-primary);
+  border-color: #ffffff;
+}
+
+.hero-edge-arrow--prev {
+  left: 18px;
+}
+
+.hero-edge-arrow--next {
+  right: 18px;
+}
+
+/* CENTERED PAGINATION DOTS */
+.hero-pagination {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
   display: flex;
   align-items: center;
-  gap: 9px;
-  pointer-events: auto;
+  gap: 8px;
 }
 
 .hero-dot {
@@ -127,84 +157,79 @@
   height: 8px;
   padding: 0;
   border: 0;
-  border-radius: 20px;
-  background: rgba(255, 255, 255, 0.65);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.6);
   transition: width 0.2s ease, background 0.2s ease;
   cursor: pointer;
 }
 
 .hero-dot--active {
-  width: 25px;
-  background: #ffd044;
-}
-
-.hero-arrows button {
-  width: 36px;
-  height: 36px;
-  display: grid;
-  place-items: center;
-  border: 1px solid rgba(255, 255, 255, 0.65);
-  border-radius: 50%;
-  background: rgba(20, 20, 20, 0.25);
-  color: #ffffff;
-  cursor: pointer;
-  transition: all 0.2s ease;
-}
-
-.hero-arrows button:hover {
-  color: #0b1f3a;
+  width: 24px;
   background: #ffffff;
 }
 
 /* TABLET */
 @media (max-width: 992px) {
   .hero-slide__action {
-    padding-bottom: 50px;
+    padding-bottom: 44px;
   }
 }
 
 /* MOBILE */
 @media (max-width: 768px) {
-  .hero-section {
-    padding-top: 12px;
-  }
   .hero-slide {
-    background-position: center;
+    min-height: 210px;
   }
+
   .hero-slide__action {
-    padding-bottom: 55px;
+    padding-bottom: 38px;
+    padding-inline: 28px;
   }
+
   .hero-slide__buttons {
     gap: 8px;
   }
+
   .hero-view-more,
   .hero-offers-button {
-    min-height: 40px;
+    min-height: 36px;
     padding: 0 14px;
-    font-size: 11px;
+    font-size: 11.5px;
   }
-  .hero-controls {
-    min-height: 46px;
+
+  .hero-edge-arrow {
+    width: 30px;
+    height: 30px;
+    font-size: 13px;
+  }
+
+  .hero-edge-arrow--prev {
+    left: 8px;
+  }
+
+  .hero-edge-arrow--next {
+    right: 8px;
+  }
+
+  .hero-pagination {
+    bottom: 10px;
   }
 }
 
 /* SMALL MOBILE */
 @media (max-width: 480px) {
+  .hero-slide {
+    min-height: 175px;
+  }
+
   .hero-slide__action {
-    padding-bottom: 52px;
+    padding-bottom: 32px;
   }
-  .hero-slide__buttons {
-    gap: 7px;
-  }
+
   .hero-view-more,
   .hero-offers-button {
-    min-height: 36px;
-    padding: 0 11px;
-    gap: 6px;
-    font-size: 10px;
-  }
-  .hero-arrows button {
-    width: 30px;
-    height: 30px;
+    min-height: 32px;
+    padding: 0 12px;
+    font-size: 11px;
   }
 }

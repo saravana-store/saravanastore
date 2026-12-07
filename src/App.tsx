@@ -14,6 +14,8 @@ import ProductsPage from "./components/products/ProductsPage";
 import ProductDetailsPage from "./pages/Products/ProductDetailsPage";
 import ContactPage from "./pages/Contact/ContactPage";
 import OffersPage from "./pages/Offers/OffersPage";
+import AboutPage from "./pages/About/AboutPage";
+import MobileDisplayRepairPage from "./pages/Services/MobileDisplayRepairPage";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -40,7 +42,12 @@ function App() {
           />
           <Route path="/product/:slug" element={<ProductDetailsPage />} />
           <Route path="/offers" element={<OffersPage />} />
+          <Route path="/about" element={<AboutPage />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route
+            path="/mobile-display-repair"
+            element={<MobileDisplayRepairPage />}
+          />
         </Route>
       </Routes>
     </BrowserRouter>

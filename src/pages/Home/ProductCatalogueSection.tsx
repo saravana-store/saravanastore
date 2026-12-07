@@ -10,6 +10,8 @@ function ProductCatalogueSection() {
   const [selectedCategory, setSelectedCategory] = useState("all");
   const [currentPage, setCurrentPage] = useState(1);
 
+  const visibleCategories = useMemo(() => categories.slice(0, 5), []);
+
   const filteredProducts = useMemo(() => {
     if (selectedCategory === "all") {
       return products;
@@ -37,21 +39,9 @@ function ProductCatalogueSection() {
   return (
     <section className="product-catalogue section">
       <div className="container">
-        <div className="product-catalogue__heading">
-          <div>
-            <span className="product-catalogue__eyebrow">
-              OUR COLLECTION
-            </span>
-            <h2 className="section-heading">Explore All Products</h2>
-            <p className="section-description">
-              Discover products across our complete collection.
-            </p>
-          </div>
-
-          <Link to="/products" className="product-catalogue__view-all">
-            View All Products <i className="bi bi-chevron-right" style={{ fontSize: 17 }} aria-hidden="true" />
-          </Link>
-        </div>
+        <h2 className="section-heading section-heading--decorated">
+          Our Products
+        </h2>
 
         <div className="product-catalogue__categories">
           <button
@@ -61,10 +51,10 @@ function ProductCatalogueSection() {
             }`}
             onClick={() => handleCategoryChange("all")}
           >
-            All Products
+            All
           </button>
 
-          {categories.map((category) => (
+          {visibleCategories.map((category) => (
             <button
               type="button"
               key={category.id}
@@ -76,13 +66,10 @@ function ProductCatalogueSection() {
               {category.name}
             </button>
           ))}
-        </div>
 
-        <div className="product-catalogue__result-info">
-          <span>
-            Showing {currentProducts.length} of {filteredProducts.length}{" "}
-            products
-          </span>
+          <Link to="/products" className="product-catalogue__category product-catalogue__category--more">
+            More
+          </Link>
         </div>
 
         {currentProducts.length > 0 ? (
@@ -112,23 +99,12 @@ function ProductCatalogueSection() {
               onClick={() => setCurrentPage((page) => page - 1)}
               aria-label="Previous page"
             >
-              <i className="bi bi-chevron-left" style={{ fontSize: 18 }} aria-hidden="true" />
+              <i className="bi bi-chevron-left" aria-hidden="true" />
             </button>
 
-            {Array.from({ length: totalPages }, (_, index) => index + 1).map(
-              (page) => (
-                <button
-                  type="button"
-                  key={page}
-                  className={currentPage === page ? "active" : ""}
-                  onClick={() => setCurrentPage(page)}
-                  aria-label={`Page ${page}`}
-                  aria-current={currentPage === page ? "page" : undefined}
-                >
-                  {page}
-                </button>
-              )
-            )}
+            <span className="product-catalogue__page-info">
+              Page {currentPage} of {totalPages}
+            </span>
 
             <button
               type="button"
@@ -136,8 +112,12 @@ function ProductCatalogueSection() {
               onClick={() => setCurrentPage((page) => page + 1)}
               aria-label="Next page"
             >
-              <i className="bi bi-chevron-right" style={{ fontSize: 18 }} aria-hidden="true" />
+              <i className="bi bi-chevron-right" aria-hidden="true" />
             </button>
+
+            <Link to="/products" className="product-catalogue__view-all-pill">
+              View All Products <i className="bi bi-arrow-right" aria-hidden="true" />
+            </Link>
           </nav>
         )}
       </div>

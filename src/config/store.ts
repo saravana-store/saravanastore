@@ -99,4 +99,10 @@ export const storeConfig = {
     name: "Saravana Store",
     url: "https://saravanmoblies.in",
   },
+
+  offers: {
+    // Set to true to show the Offer Section on the Home Page & active deals on /offers.
+    // Set to false to hide the Home Page offer section and display "Offer Unavailable" on /offers.
+    enabled: true,
+  },
 } as const;

@@ -30,51 +30,27 @@ function Header() {
         <Link
           to="/"
           className="store-logo"
-          aria-label="Saravana Mobiles Home"
+          aria-label="Saravana Store Home"
           onClick={closeMobileMenu}
         >
           <img
             src="/images/saravan-mobiles-logo.png"
-            alt="Saravan Mobiles Logo"
+            alt="Saravana Store Logo"
             className="store-logo__image"
           />
 
           <span className="store-logo__content">
             <strong>
-              SARAVANA <span>MOBILES</span>
+              SARAVANA <span>STORE</span>
             </strong>
-            <small>Mobiles • Furniture • Home Electronics</small>
+            <small>Mobiles • Furniture • Electronics</small>
           </span>
         </Link>
-
-        {/* Search */}
-        <form className="header-search" onSubmit={handleSearchSubmit}>
-          <i className="bi bi-search" aria-hidden="true" />
-          <input
-            type="search"
-            value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder="Search mobiles, furniture, electronics, ACs..."
-            aria-label="Search products"
-          />
-          <button type="submit" aria-label="Submit search">
-            <i className="bi bi-search" aria-hidden="true" />
-          </button>
-        </form>
 
         {/* Desktop Navigation */}
         <nav className="header-navigation" aria-label="Main navigation">
           <NavLink to="/" end className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}>
             Home
-          </NavLink>
-          <NavLink to="/category/mobiles" className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}>
-            Mobiles
-          </NavLink>
-          <NavLink to="/category/furniture" className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}>
-            Furniture
-          </NavLink>
-          <NavLink to="/products" className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}>
-            Products
           </NavLink>
           <NavLink to="/categories" className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}>
             Categories
@@ -83,10 +59,30 @@ function Header() {
             <span>Offers</span>
             <span className="nav-badge">HOT</span>
           </NavLink>
+          <NavLink to="/products" className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}>
+            Products
+          </NavLink>
+          <NavLink to="/about" className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}>
+            About
+          </NavLink>
           <NavLink to="/contact" className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}>
             Contact
           </NavLink>
         </nav>
+
+        {/* Search */}
+        <form className="header-search" onSubmit={handleSearchSubmit}>
+          <input
+            type="search"
+            value={searchQuery}
+            onChange={(e) => setSearchQuery(e.target.value)}
+            placeholder="Search for products..."
+            aria-label="Search products"
+          />
+          <button type="submit" aria-label="Submit search">
+            <i className="bi bi-search" aria-hidden="true" />
+          </button>
+        </form>
 
         {/* Header Actions */}
         <div className="header-actions">
