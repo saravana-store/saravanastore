@@ -2,7 +2,11 @@ import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 
 import offersData from "../../data/offers.json";
-import { offerImages } from "../../data/offerImages";
+import {
+  featuredOffer,
+  featuredOfferImage,
+  promoOffers,
+} from "../../data/promoOffers";
 import { storeConfig } from "../../config/store";
 import type { Offer } from "../../types/offer.types";
 import {
@@ -12,6 +16,7 @@ import {
 } from "../../utils/productHelpers";
 import { buildWhatsAppUrl } from "../../utils/whatsapp";
 import ProductCard from "../Home/ProductCard";
+import OfferStatusBadge from "../../components/offers/OfferStatusBadge";
 import WhyChooseUs from "../../components/home/WhyChooseUs";
 import LocalShowroomSection from "../../components/home/LocalShowroomSection";
 import SEO from "../../components/common/SEO";
@@ -20,6 +25,8 @@ import { generateBreadcrumbSchema } from "../../utils/schemaGenerators";
 import "./OffersPage.css";
 
 const offers = offersData as Offer[];
+
+type OfferStatusFilter = "all" | "valid" | "expired";
 
 const offerCategorySlugs = [
   "mobiles",
@@ -33,32 +40,66 @@ const offerCategorySlugs = [
 
 function OffersPage() {
   const [selectedCategory, setSelectedCategory] = useState("all");
+  const [statusFilter, setStatusFilter] = useState<OfferStatusFilter>("all");
 
-  const activeOffers = useMemo(() => {
+  const allOffers = useMemo(() => {
     if (!storeConfig.offers.enabled) {
       return [];
     }
 
     return offers
-      .filter((offer) => offer.active === true)
       .map((offer) => ({
         offer,
         product: getProductBySlug(offer.productSlug),
       }))
-      .filter((item) => Boolean(item.product));
+      .filter(
+        (
+          item
+        ): item is {
+          offer: Offer;
+          product: NonNullable<ReturnType<typeof getProductBySlug>>;
+        } => Boolean(item.product)
+      )
+      .sort((a, b) => Number(b.offer.valid) - Number(a.offer.valid));
   }, []);
 
-  const isOffersAvailable = storeConfig.offers.enabled && activeOffers.length > 0;
+  const isOffersAvailable = storeConfig.offers.enabled && allOffers.length > 0;
 
-  const filteredOffers = useMemo(() => {
+  const hasAnyValidOffer = useMemo(
+    () =>
+      allOffers.some((item) => item.offer.valid) ||
+      featuredOffer.valid ||
+      promoOffers.some((promo) => promo.valid),
+    [allOffers]
+  );
+
+  const categoryOffers = useMemo(() => {
     if (selectedCategory === "all") {
-      return activeOffers;
+      return allOffers;
     }
 
-    return activeOffers.filter(
-      (item) => item.product?.categoryId === selectedCategory
+    return allOffers.filter(
+      (item) => item.product.categoryId === selectedCategory
     );
-  }, [activeOffers, selectedCategory]);
+  }, [allOffers, selectedCategory]);
+
+  const validCount = useMemo(
+    () => categoryOffers.filter((item) => item.offer.valid).length,
+    [categoryOffers]
+  );
+  const expiredCount = categoryOffers.length - validCount;
+
+  const filteredOffers = useMemo(() => {
+    if (statusFilter === "valid") {
+      return categoryOffers.filter((item) => item.offer.valid);
+    }
+
+    if (statusFilter === "expired") {
+      return categoryOffers.filter((item) => !item.offer.valid);
+    }
+
+    return categoryOffers;
+  }, [categoryOffers, statusFilter]);
 
   const offerCategories = useMemo(
     () =>
@@ -67,71 +108,6 @@ function OffersPage() {
         .filter((cat): cat is NonNullable<typeof cat> => Boolean(cat)),
     []
   );
-
-  const featuredOfferImg =
-    offerImages.find((img) => img.id.includes("general-offers"))?.src ??
-    offerImages[0]?.src ??
-    "";
-
-  const promoCards = [
-    {
-      id: "mobile-mania",
-      title: "Mobile Mania",
-      subtitle: "Latest 5G Smartphones & Deals",
-      theme: "blue",
-      image:
-        offerImages.find((img) => img.id.includes("mobile"))?.src ??
-        getCategoryImages("mobiles")[0] ??
-        "",
-      link: "/category/mobiles",
-    },
-    {
-      id: "home-appliances",
-      title: "Home Appliances",
-      subtitle: "Best Showroom Deals Everyday",
-      theme: "orange",
-      image:
-        offerImages.find((img) => img.id.includes("appliance-offers"))?.src ??
-        getCategoryImages("small-home-appliances")[0] ??
-        featuredOfferImg,
-      link: "/category/small-home-appliances",
-    },
-    {
-      id: "cool-acs",
-      title: "Cool Deals",
-      subtitle: "on Energy-Saving ACs",
-      theme: "navy",
-      image: getCategoryImages("air-conditioners")[0] ?? featuredOfferImg,
-      link: "/category/air-conditioners",
-    },
-    {
-      id: "upgrade-home",
-      title: "Upgrade Your Home",
-      subtitle: "with Solid Wood Furniture",
-      theme: "rose",
-      image:
-        offerImages.find((img) => img.id.includes("furniture"))?.src ??
-        getCategoryImages("furniture")[0] ??
-        "",
-      link: "/category/furniture",
-    },
-    {
-      id: "save-tvs",
-      title: "Save More",
-      subtitle: "on 4K Smart LED TVs",
-      theme: "indigo",
-      image: getCategoryImages("led-tvs")[0] ?? featuredOfferImg,
-      link: "/category/led-tvs",
-    },
-    {
-      id: "more-categories",
-      title: "Special Offers",
-      subtitle: "on More Categories",
-      theme: "teal",
-      image: getCategoryImages("washing-machines")[0] ?? featuredOfferImg,
-      link: "/categories",
-    },
-  ];
 
   const whatsappUrl = buildWhatsAppUrl(
     "Hello! I would like to know about current showroom offers at Saravana Store, Jaggampeta."
@@ -171,7 +147,7 @@ function OffersPage() {
                 <p className="offers-hero__pill">Shop More. Save More.</p>
               </div>
 
-              {isOffersAvailable && (
+              {isOffersAvailable && hasAnyValidOffer && (
                 <div className="offers-hero__badge">
                   <span>UP TO</span>
                   <strong>50%</strong>
@@ -235,24 +211,45 @@ function OffersPage() {
             {/* Big Savings Featured Banner */}
             <section className="offers-featured">
               <div className="container">
-                <div className="offers-featured__banner">
+                <div
+                  className={`offers-featured__banner ${
+                    !featuredOffer.valid
+                      ? "offers-featured__banner--expired"
+                      : ""
+                  }`}
+                >
                   <div className="offers-featured__text">
-                    <span className="offers-featured__tag">
-                      Limited Time Offer
-                    </span>
-                    <h2>Big Savings on Top Products!</h2>
-                    <p>Grab the best deals before they're gone!</p>
-                    <Link to="/products" className="offers-featured__btn">
-                      <span>Shop Now</span>
-                      <i className="bi bi-arrow-right" aria-hidden="true" />
-                    </Link>
+                    <div className="offers-featured__tags">
+                      <span className="offers-featured__tag">
+                        {featuredOffer.tag}
+                      </span>
+                      <OfferStatusBadge valid={featuredOffer.valid} />
+                    </div>
+                    <h2>{featuredOffer.title}</h2>
+                    <p>{featuredOffer.subtitle}</p>
+                    {featuredOffer.valid ? (
+                      <Link
+                        to={featuredOffer.ctaLink}
+                        className="offers-featured__btn"
+                      >
+                        <span>{featuredOffer.ctaLabel}</span>
+                        <i className="bi bi-arrow-right" aria-hidden="true" />
+                      </Link>
+                    ) : (
+                      <span
+                        className="offers-featured__btn offers-featured__btn--expired"
+                        aria-disabled="true"
+                      >
+                        <span>Offer Expired</span>
+                      </span>
+                    )}
                   </div>
 
-                  {featuredOfferImg && (
+                  {featuredOfferImage && (
                     <div className="offers-featured__media">
                       <img
-                        src={featuredOfferImg}
-                        alt="Big Savings on Top Products"
+                        src={featuredOfferImage}
+                        alt={featuredOffer.title}
                         loading="lazy"
                       />
                     </div>
@@ -260,7 +257,7 @@ function OffersPage() {
 
                   <div className="offers-featured__badge">
                     <span>UP TO</span>
-                    <strong>50%</strong>
+                    <strong>{featuredOffer.discountPercent}</strong>
                     <span>OFF</span>
                   </div>
                 </div>
@@ -271,60 +268,135 @@ function OffersPage() {
             <section className="offers-promo-section">
               <div className="container">
                 <div className="offers-promo-grid">
-                  {promoCards.map((card) => (
-                    <Link
-                      to={card.link}
-                      key={card.id}
-                      className={`offer-promo-card offer-promo-card--${card.theme}`}
-                    >
-                      <div className="offer-promo-card__text">
-                        <h3>{card.title}</h3>
-                        <p>{card.subtitle}</p>
-                        <span className="offer-promo-card__cta">
-                          <span>Shop Now</span>
-                          <i className="bi bi-arrow-right" aria-hidden="true" />
-                        </span>
-                      </div>
-
-                      {card.image && (
-                        <div className="offer-promo-card__media">
-                          <img src={card.image} alt={card.title} loading="lazy" />
+                  {promoOffers.map((card) => {
+                    const cardContent = (
+                      <>
+                        <div className="offer-promo-card__text">
+                          <OfferStatusBadge
+                            valid={card.valid}
+                            className="offer-promo-card__status"
+                          />
+                          <h3>{card.title}</h3>
+                          <p>{card.subtitle}</p>
+                          <span className="offer-promo-card__cta">
+                            <span>
+                              {card.valid ? "Shop Now" : "Offer Expired"}
+                            </span>
+                            {card.valid && (
+                              <i
+                                className="bi bi-arrow-right"
+                                aria-hidden="true"
+                              />
+                            )}
+                          </span>
                         </div>
-                      )}
-                    </Link>
-                  ))}
+
+                        {card.image && (
+                          <div className="offer-promo-card__media">
+                            <img
+                              src={card.image}
+                              alt={card.title}
+                              loading="lazy"
+                            />
+                          </div>
+                        )}
+                      </>
+                    );
+
+                    return card.valid ? (
+                      <Link
+                        to={card.link}
+                        key={card.id}
+                        className={`offer-promo-card offer-promo-card--${card.theme}`}
+                      >
+                        {cardContent}
+                      </Link>
+                    ) : (
+                      <div
+                        key={card.id}
+                        className={`offer-promo-card offer-promo-card--${card.theme} offer-promo-card--expired`}
+                        aria-disabled="true"
+                      >
+                        {cardContent}
+                      </div>
+                    );
+                  })}
                 </div>
               </div>
             </section>
 
-            {/* Active Offer Products */}
+            {/* Showroom Offers */}
             <section className="offers-content">
               <div className="container">
                 <div className="offers-section-heading">
                   <div>
                     <span className="offers-section-label">DEALS FOR YOU</span>
-                    <h2>Available Offers</h2>
+                    <h2>Showroom Offers</h2>
                     <p>
-                      Explore active showroom offers. Enquire on WhatsApp for
-                      today's availability.
+                      Explore our showroom offers with live validity status.
+                      Enquire on WhatsApp for today's availability.
                     </p>
                   </div>
 
-                  <span className="offers-count">
-                    {filteredOffers.length}{" "}
-                    {filteredOffers.length === 1 ? "Offer" : "Offers"}
-                  </span>
+                  <div className="offers-section-controls">
+                    <div
+                      className="offers-status-filters"
+                      role="group"
+                      aria-label="Filter offers by status"
+                    >
+                      {(["all", "valid", "expired"] as const).map((status) => {
+                        const count =
+                          status === "all"
+                            ? categoryOffers.length
+                            : status === "valid"
+                              ? validCount
+                              : expiredCount;
+                        const label =
+                          status === "all"
+                            ? "All"
+                            : status === "valid"
+                              ? "Valid"
+                              : "Expired";
+
+                        return (
+                          <button
+                            key={status}
+                            type="button"
+                            className={`offers-status-pill offers-status-pill--${status} ${
+                              statusFilter === status ? "active" : ""
+                            }`}
+                            onClick={() => setStatusFilter(status)}
+                          >
+                            <span>{label}</span>
+                            <span className="offers-status-pill__count">
+                              {count}
+                            </span>
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
                 </div>
 
                 {filteredOffers.length > 0 ? (
                   <div className="offers-product-grid">
                     {filteredOffers.map(({ offer, product }) => (
-                      <div className="offer-product-item" key={offer.id}>
-                        {offer.title && (
-                          <span className="offer-title">{offer.title}</span>
-                        )}
+                      <div
+                        className={`offer-product-item ${
+                          !offer.valid ? "offer-product-item--expired" : ""
+                        }`}
+                        key={offer.id}
+                      >
+                        <div className="offer-product-item__header">
+                          <OfferStatusBadge valid={offer.valid} />
+                          {offer.title && (
+                            <span className="offer-title">{offer.title}</span>
+                          )}
+                        </div>
 
-                        <ProductCard product={product!} />
+                        <div className="offer-product-item__card">
+                          <ProductCard product={product} />
+                        </div>
 
                         {offer.description && (
                           <p className="offer-description">
@@ -339,14 +411,23 @@ function OffersPage() {
                     <div className="offers-empty-icon">
                       <i className="bi bi-tags" aria-hidden="true" />
                     </div>
-                    <h3>No offers in this category</h3>
+                    <h3>
+                      {statusFilter === "expired"
+                        ? "No expired offers"
+                        : statusFilter === "valid"
+                          ? "No valid offers match this filter"
+                          : "No offers in this category"}
+                    </h3>
                     <p>
-                      Try selecting "All Offers" to view all currently active
-                      showroom deals.
+                      Try resetting the category or status filter to view all
+                      available showroom offers.
                     </p>
                     <button
                       type="button"
-                      onClick={() => setSelectedCategory("all")}
+                      onClick={() => {
+                        setSelectedCategory("all");
+                        setStatusFilter("all");
+                      }}
                       className="offers-browse-button"
                     >
                       Show All Offers
@@ -357,7 +438,7 @@ function OffersPage() {
             </section>
           </>
         ) : (
-          /* Offer Unavailable State when enabled === false or no active offers */
+          /* Offer Unavailable State when enabled === false or no offers configured */
           <section className="offers-unavailable">
             <div className="container">
               <div className="offers-empty-state">

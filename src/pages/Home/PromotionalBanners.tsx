@@ -29,9 +29,9 @@ const promotions = [
 ];
 
 function PromotionalBanners() {
-  const hasActiveOffer = offers.some((offer) => offer.active === true);
+  const hasValidOffer = offers.some((offer) => offer.valid === true);
 
-  if (!storeConfig.offers.enabled || !hasActiveOffer) {
+  if (!storeConfig.offers.enabled || !hasValidOffer) {
     return null;
   }
 

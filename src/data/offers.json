@@ -4,34 +4,34 @@
     "productSlug": "cot-teak-cots-6-x-6-ft-003",
     "title": "Solid Teak Wood Cot Festive Price",
     "description": "Handcrafted pure teak bed with premium finish & free home delivery.",
-    "active": true
+    "valid": false
   },
   {
     "id": "offer-diwali-furniture-02",
     "productSlug": "cot-diwan-cots-6-x-3-ft-001",
     "title": "Diwan Cot Home Makeover Offer",
     "description": "Compact solid living cot with storage and modern wood grain aesthetics.",
-    "active": true
+    "valid": false
   },
   {
     "id": "offer-diwali-appliances-01",
     "productSlug": "midea-semi-automatic-7-kg-022",
     "title": "Washing Machine Mega Exchange Offer",
     "description": "Special appliance exchange discount + 5 year motor warranty included.",
-    "active": true
+    "valid": false
   },
   {
     "id": "offer-diwali-appliances-02",
     "productSlug": "lloyd-single-door-055",
     "title": "Refrigerator Festive Chill Deal",
     "description": "Fast ice maker and 5-star inverter power savings with free installation.",
-    "active": true
+    "valid": false
   },
   {
     "id": "offer-diwali-tv-01",
     "productSlug": "impex-led-television-32-inch-091",
     "title": "Smart LED TV Diwali Bumper Offer",
     "description": "Frameless HD Smart TV with pre-installed streaming apps and 2-year warranty.",
-    "active": true
+    "valid": false
   }
 ]
