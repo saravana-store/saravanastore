@@ -198,20 +198,18 @@
     "/assets/categories/mobiles/xiaomi/xiaomi-17t.jpg"
   ],
   "air-conditioners": [
-    "/assets/categories/air-conditioners/ac-1.svg",
-    "/assets/categories/air-conditioners/ac-2.svg"
+    "/images/categories/category-air-conditioners.jpg"
   ],
   "led-tvs": [
-    "/assets/categories/led-tvs/tv-1.svg",
-    "/assets/categories/led-tvs/tv-2.svg"
+    "/images/categories/category-led-tvs.jpg"
   ],
   "water-heaters": [
-    "/assets/categories/water-heaters/geyser-1.svg"
+    "/images/categories/category-water-heaters.jpg"
   ],
   "voltage-stabilizers": [
-    "/assets/categories/voltage-stabilizers/stabilizer-1.svg"
+    "/images/categories/category-voltage-stabilizers.jpg"
   ],
   "lighting": [
-    "/assets/categories/lighting/light-1.svg"
+    "/images/categories/category-lighting.jpg"
   ]
 }

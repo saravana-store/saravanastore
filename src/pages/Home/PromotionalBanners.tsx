@@ -10,19 +10,19 @@ const offers = offersData as Offer[];
 const promotions = [
   {
     id: "mobiles",
-    image: offerImages.find((image) => image.id.includes("mobile"))?.src,
+    image: offerImages.find((image) => image.id.includes("mobile-offers"))?.src,
     theme: "mobile",
     link: "/category/mobiles",
   },
   {
-    id: "furniture",
-    image: offerImages.find((image) => image.id.includes("furniture"))?.src,
+    id: "appliances",
+    image: offerImages.find((image) => image.id.includes("appliance-offers"))?.src,
     theme: "furniture",
-    link: "/category/furniture",
+    link: "/categories",
   },
   {
     id: "offers",
-    image: offerImages.find((image) => image.id.includes("electronics"))?.src,
+    image: offerImages.find((image) => image.id.includes("general-offers"))?.src,
     theme: "offers",
     link: "/offers",
   },

@@ -44,7 +44,7 @@ function CategoriesPage() {
   }, [search]);
 
   const promoOfferImage =
-    offerImages.find((img) => img.id.includes("electronics"))?.src ??
+    offerImages.find((img) => img.id.includes("general-offers"))?.src ??
     offerImages[0]?.src ??
     "";
 

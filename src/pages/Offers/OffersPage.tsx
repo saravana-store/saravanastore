@@ -69,7 +69,7 @@ function OffersPage() {
   );
 
   const featuredOfferImg =
-    offerImages.find((img) => img.id.includes("electronics"))?.src ??
+    offerImages.find((img) => img.id.includes("general-offers"))?.src ??
     offerImages[0]?.src ??
     "";
 
@@ -91,6 +91,7 @@ function OffersPage() {
       subtitle: "Best Showroom Deals Everyday",
       theme: "orange",
       image:
+        offerImages.find((img) => img.id.includes("appliance-offers"))?.src ??
         getCategoryImages("small-home-appliances")[0] ??
         featuredOfferImg,
       link: "/category/small-home-appliances",

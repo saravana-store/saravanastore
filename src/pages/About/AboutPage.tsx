@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import { storeConfig } from "../../config/store";
-import { getCategoryImages } from "../../utils/productHelpers";
 import WhyChooseUs from "../../components/home/WhyChooseUs";
 import LocalShowroomSection from "../../components/home/LocalShowroomSection";
 import SEO from "../../components/common/SEO";
@@ -58,8 +57,7 @@ function AboutPage() {
     { name: "About Us", path: "/about" },
   ];
 
-  const showroomImg =
-    getCategoryImages("furniture")[0] || "/images/banners/diwali-hero-01.png";
+  const showroomImg = "/images/banners/saravana-mobiles-contact-showroom.jpg";
 
   return (
     <>

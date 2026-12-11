@@ -65,7 +65,7 @@
 }
 
 .category-card__media img.category-thumb--mobile {
-  object-position: center 18%;
+  object-position: center;
 }
 
 .category-card__media--more {

@@ -147,9 +147,8 @@
 }
 
 .category-page-card__image img.category-thumb--mobile {
-  object-fit: contain;
-  background: linear-gradient(135deg, #eef4fc 0%, #fff7ed 100%);
-  padding: 10px;
+  object-fit: cover;
+  object-position: center;
 }
 
 .category-page-card:hover .category-page-card__image img {

@@ -3,78 +3,91 @@
     "id": "mobiles",
     "name": "Mobiles & Smartphones",
     "slug": "mobiles",
+    "image": "/images/categories/category-mobiles.jpg",
     "description": "Explore the latest 5G smartphones, flagship devices, and mobile accessories at best prices."
   },
   {
     "id": "furniture",
     "name": "Furniture & Living",
     "slug": "furniture",
+    "image": "/images/categories/category-furniture.jpg",
     "description": "Premium solid wood cots, diwan cots, teak beds, sofas, and elegant home furniture."
   },
   {
     "id": "washing-machines",
     "name": "Washing Machines",
     "slug": "washing-machines",
+    "image": "/images/categories/category-washing-machines.jpg",
     "description": "Top-load, front-load, and semi-automatic washing machines with cutting-edge smart wash care."
   },
   {
     "id": "refrigerators",
     "name": "Refrigerators",
     "slug": "refrigerators",
+    "image": "/images/categories/category-refrigerators.jpg",
     "description": "Single-door, double-door, and frost-free refrigerators with energy-efficient digital inverters."
   },
   {
     "id": "air-conditioners",
     "name": "Air Conditioners",
     "slug": "air-conditioners",
+    "image": "/images/categories/category-air-conditioners.jpg",
     "description": "Split and inverter air conditioners designed for rapid cooling and maximum energy savings."
   },
   {
     "id": "led-tvs",
     "name": "Smart LED TVs",
     "slug": "led-tvs",
+    "image": "/images/categories/category-led-tvs.jpg",
     "description": "Stunning 4K Ultra HD smart televisions with immersive surround audio and bezel-less displays."
   },
   {
     "id": "small-home-appliances",
     "name": "Kitchen & Small Appliances",
     "slug": "small-home-appliances",
+    "image": "/images/categories/category-small-home-appliances.jpg",
     "description": "Mixer grinders, wet grinders, induction cooktops, gas stoves, and essential kitchen aids."
   },
   {
     "id": "fans",
     "name": "Fans & Air Coolers",
     "slug": "fans",
+    "image": "/images/categories/category-fans.jpg",
     "description": "High-speed ceiling fans, table fans, pedestal fans, and energy-saving BLDC fans."
   },
   {
     "id": "water-heaters",
     "name": "Water Heaters & Geysers",
     "slug": "water-heaters",
+    "image": "/images/categories/category-water-heaters.jpg",
     "description": "Instant water heaters and 5-star storage geysers built for durable thermal insulation."
   },
   {
     "id": "audio-systems",
     "name": "Audio & Sound Systems",
     "slug": "audio-systems",
+    "image": "/images/categories/category-audio-systems.jpg",
     "description": "High-bass party speakers, home theaters, soundbars, and wireless sound systems."
   },
   {
     "id": "voltage-stabilizers",
     "name": "Voltage Stabilizers",
     "slug": "voltage-stabilizers",
+    "image": "/images/categories/category-voltage-stabilizers.jpg",
     "description": "Smart digital voltage stabilizers protecting your AC, refrigerator, and LED TVs."
   },
   {
     "id": "electrical-appliances",
     "name": "Electrical Appliances",
     "slug": "electrical-appliances",
+    "image": "/images/categories/category-electrical-appliances.jpg",
     "description": "Essential electrical home equipment, irons, switches, and household appliances."
   },
   {
     "id": "lighting",
     "name": "Lighting & Electricals",
     "slug": "lighting",
+    "image": "/images/categories/category-lighting.jpg",
     "description": "Energy-saving LED panel lights, smart ceiling bulbs, and decorative home lighting."
   },
   {
